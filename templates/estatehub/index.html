@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EstateHub · 房产中介站</title>
+<meta name="description" content="房源卡片、筛选条、经纪人列表，适合房产中介与楼盘推广。">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap nav-in">
+<a class="logo" href="#top">EstateHub</a>
+<button class="burger" aria-label="打开菜单">☰</button>
+<nav class="links"><a href="#listings">房源列表</a><a href="#agents">经纪人</a><a href="#guide">购房指南</a><a href="#contact">联系我们</a></nav>
+</div></header>
+<main id="top">
+
+<section class="hero"><div class="wrap">
+<p class="kicker">EstateHub</p>
+<h1>找到你的家</h1>
+<p class="lead">真房源、真价格、真经纪人。每套在售房源均经实地核验，价格与成交记录公开可查。</p>
+<form class="search-bar demo-form">
+<select aria-label="区域"><option>全部区域</option><option>浦东新区</option><option>徐汇区</option><option>静安区</option><option>闵行区</option></select>
+<select aria-label="户型"><option>不限户型</option><option>一室</option><option>两室</option><option>三室</option><option>四室+</option></select>
+<select aria-label="总价"><option>不限总价</option><option>300 万内</option><option>300–600 万</option><option>600–1000 万</option><option>1000 万+</option></select>
+<button class="btn" type="submit">搜索房源</button><div class="form-msg"></div></form>
+<div class="hero-points"><span>✓ 真房源核验</span><span>✓ 佣金明码标价</span><span>✓ 交易资金监管</span></div>
+</div></section>
+
+<section id="listings"><div class="wrap">
+<div class="shop-head"><div><p class="kicker">Listings</p><h2>精选房源</h2></div>
+<div class="filters" id="filters"><button class="on" data-f="全部">全部</button><button data-f="二手房">二手房</button><button data-f="新房">新房</button><button data-f="租房">租房</button></div></div>
+<div class="grid3" id="homeGrid">
+<article class="card home" data-kind="二手房"><div class="thumb" style="background:linear-gradient(140deg,#86efac,#15803d)"><span class="badge">急售</span><span class="thumb-txt">滨江</span></div>
+<h3>滨江花园 · 江景三房</h3><p class="meta">浦东 · 陆家嘴 · 3室2厅 · 128㎡</p>
+<p class="price">¥1,280 万<small> · 10万/㎡</small></p>
+<div class="home-foot"><span class="tag">二手房</span><a href="#contact">预约看房 →</a></div></article><article class="card home" data-kind="新房"><div class="thumb" style="background:linear-gradient(140deg,#fde68a,#d97706)"><span class="badge">新盘</span><span class="thumb-txt">梧桐</span></div>
+<h3>梧桐公馆 · 新盘首开</h3><p class="meta">徐汇 · 衡山路 · 2室2厅 · 89㎡</p>
+<p class="price">¥860 万<small> · 9.7万/㎡</small></p>
+<div class="home-foot"><span class="tag">新房</span><a href="#contact">预约看房 →</a></div></article><article class="card home" data-kind="租房"><div class="thumb" style="background:linear-gradient(140deg,#93c5fd,#2563eb)"><span class="thumb-txt">静安</span></div>
+<h3>静安里 · 精装一室</h3><p class="meta">静安 · 南京西路 · 1室1厅 · 52㎡</p>
+<p class="price">¥6,800<small>/月</small></p>
+<div class="home-foot"><span class="tag">租房</span><a href="#contact">预约看房 →</a></div></article><article class="card home" data-kind="二手房"><div class="thumb" style="background:linear-gradient(140deg,#f9a8d4,#db2777)"><span class="thumb-txt">莘庄</span></div>
+<h3>莘庄地铁口 · 刚需两房</h3><p class="meta">闵行 · 莘庄 · 2室1厅 · 76㎡</p>
+<p class="price">¥438 万<small> · 5.8万/㎡</small></p>
+<div class="home-foot"><span class="tag">二手房</span><a href="#contact">预约看房 →</a></div></article><article class="card home" data-kind="新房"><div class="thumb" style="background:linear-gradient(140deg,#a5b4fc,#4f46e5)"><span class="thumb-txt">云栖</span></div>
+<h3>云栖墅 · 联排别墅</h3><p class="meta">青浦 · 朱家角 · 4室3厅 · 210㎡</p>
+<p class="price">¥1,650 万<small> · 7.9万/㎡</small></p>
+<div class="home-foot"><span class="tag">新房</span><a href="#contact">预约看房 →</a></div></article><article class="card home" data-kind="租房"><div class="thumb" style="background:linear-gradient(140deg,#6ee7b7,#059669)"><span class="badge">近地铁</span><span class="thumb-txt">大学</span></div>
+<h3>大学城 · 青年公寓</h3><p class="meta">松江 · 大学城 · 1室0厅 · 38㎡</p>
+<p class="price">¥2,600<small>/月</small></p>
+<div class="home-foot"><span class="tag">租房</span><a href="#contact">预约看房 →</a></div></article>
+</div>
+<div class="stats" style="margin-top:46px">
+<div><b>3,800+</b><span>在售真房源</span></div><div><b>12,000+</b><span>累计成交</span></div>
+<div><b>1.2%</b><span>透明佣金</span></div><div><b>98%</b><span>客户满意度</span></div></div>
+</div></section>
+
+<section class="band" id="agents"><div class="wrap">
+<p class="kicker">Agents</p><h2>明星经纪人</h2>
+<div class="grid3">
+<div class="card person"><div class="avatar a1">赵</div><h3>赵天宇 · 浦东片区</h3><p>从业 9 年，陆家嘴与联洋板块专家，累计成交 214 套，客户评分 5.0。</p><p class="tag">本月成交 6 套</p></div>
+<div class="card person"><div class="avatar a2">钱</div><h3>钱晓彤 · 徐汇片区</h3><p>学区房与老洋房专家，熟悉每所学校的划片变动，帮 90+ 家庭安家徐汇。</p><p class="tag">本月成交 5 套</p></div>
+<div class="card person"><div class="avatar a3">孙</div><h3>孙浩然 · 租赁专员</h3><p>专注青年租房，房源实拍无滤镜，押金托管、合同备案一条龙。</p><p class="tag">本月成交 23 单</p></div>
+</div>
+<blockquote class="quote">「看了半年房，EstateHub 是唯一没带我看过假房源的中介，佣金提前写进合同，没有任何套路。」—— 购房客户 吴先生</blockquote>
+</div></section>
+
+<section id="guide"><div class="wrap">
+<p class="kicker">Guide</p><h2>购房四步</h2>
+<div class="steps">
+<div><b>1 · 需求匹配</b><p>预算、通勤、学区一次聊清，系统匹配 + 经纪人人工筛选。</p></div>
+<div><b>2 · 实地看房</b><p>一次约看 3–5 套，带看报告记录采光、噪音与物业情况。</p></div>
+<div><b>3 · 谈价签约</b><p>参考同小区近 6 个月成交价谈判，合同条款逐条讲解。</p></div>
+<div><b>4 · 过户交房</b><p>资金监管、贷款、过户全程陪同，交房后赠送开荒保洁。</p></div>
+</div></div></section>
+
+<section><div class="wrap"><p class="kicker">FAQ</p><h2>常见问题</h2>
+<details><summary>佣金怎么收？</summary><p>二手房买卖佣金 1.2% 明码标价，签约前写入合同；租房佣金为半个月租金，无其他隐形费用。</p></details><details><summary>房源真实吗？</summary><p>每套房源上架前实地核验房产证与委托书，页面标注核验日期；发现假房源举报奖励 500 元。</p></details><details><summary>贷款能帮忙办吗？</summary><p>合作 12 家银行，免费做贷款预审与利率比价，公积金、组合贷均可协助办理。</p></details><details><summary>卖房委托流程？</summary><p>线上提交或到店委托，免费估价与摄影，48 小时内上架推广，成交前不收任何费用。</p></details>
+</div></section>
+
+<section id="contact" class="band"><div class="wrap grid2">
+<div><p class="kicker">Contact</p><h2>告诉我们，<br>你想住在哪里</h2>
+<p class="lead">上海市浦东新区世纪大道 1200 号<br>电话：021-6880 0000（8:00–22:00）</p></div>
+<form class="demo-form card">
+<label>您的姓名<input required placeholder="怎么称呼"></label>
+<label>手机号码<input required type="tel" placeholder="经纪人联系您"></label>
+<label>需求<select><option>买二手房</option><option>买新房</option><option>租房</option><option>卖房委托</option></select></label>
+<label>预算与区域<textarea rows="2" placeholder="如：浦东两房，总价 600 万内，近地铁"></textarea></label>
+<button class="btn" type="submit">提交需求</button><div class="form-msg"></div>
+</form></div></section>
+
+</main>
+<footer><div class="wrap foot">
+<div><div class="logo">EstateHub</div><small>找到你的家</small></div>
+<div><small>上海市浦东新区世纪大道 1200 号 · 021-6880 0000 · 经营许可证沪房经证字第 0000 号（示例）<br>© <span id="year"></span> EstateHub · 本站为模板演示，文案与数据均为示例</small></div>
+</div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

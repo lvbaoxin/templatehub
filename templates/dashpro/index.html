@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DashPro · 数据管理后台</title>
+<meta name="description" content="侧边栏 + 数据卡片 + 图表区 + 表格的完整后台骨架，适合 SaaS 管理端、数据平台。">
+<link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+<div class="shell">
+<aside class="side" id="side">
+  <div class="logo">◆ DashPro</div>
+  <nav>
+    <a class="active" href="#overview">▦ 概览</a><a href="#reports">▤ 数据报表</a>
+    <a href="#users">◉ 用户管理</a><a href="#orders">☰ 订单列表</a>
+    <a href="#tasks">✓ 待办事项</a><a href="#help">? 帮助中心</a><a href="#settings">⚙ 设置</a>
+  </nav>
+  <div class="side-foot"><div class="avatar">管</div><div><b>管理员</b><br><small>admin@dashpro.example</small></div></div>
+</aside>
+<div class="main">
+  <header class="topbar">
+    <button class="burger" id="sideToggle" aria-label="打开侧栏">☰</button>
+    <div><h1>概览</h1><small>2026 年 12 月 26 日 · 数据更新于 09:30</small></div>
+    <div class="top-actions"><input class="search" placeholder="搜索客户 / 订单号"><button class="btn sm" id="exportBtn">导出报表</button></div>
+  </header>
+
+  <section class="metrics" id="overview">
+    <div class="mcard"><span>今日营收</span><b>¥128,540</b><em class="up">▲ 12.4% 较昨日</em></div>
+    <div class="mcard"><span>新增订单</span><b>342</b><em class="up">▲ 8.1% 较昨日</em></div>
+    <div class="mcard"><span>活跃用户</span><b>18,204</b><em class="up">▲ 3.6% 较昨日</em></div>
+    <div class="mcard"><span>退款率</span><b>0.82%</b><em class="down">▼ 0.15% 较昨日</em></div>
+  </section>
+
+  <section class="panel" id="reports">
+    <div class="panel-head"><h2>本周订单趋势</h2><div class="seg"><button class="on">订单量</button><button>营收</button><button>访客</button></div></div>
+    <div class="chart"><div class="bar" style="height:42%"><span>周一</span></div><div class="bar" style="height:58%"><span>周二</span></div><div class="bar" style="height:50%"><span>周三</span></div><div class="bar" style="height:72%"><span>周四</span></div><div class="bar" style="height:88%"><span>周五</span></div><div class="bar" style="height:64%"><span>周六</span></div><div class="bar" style="height:79%"><span>周日</span></div></div>
+    <div class="chart-note">周五为本周峰值（促销活动上线）。把鼠标悬停在柱子上可查看当日数值示例。</div>
+  </section>
+
+  <div class="cols">
+    <section class="panel" id="orders">
+      <div class="panel-head"><h2>最新订单</h2><a href="#orders">查看全部 →</a></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>客户</th><th>套餐</th><th>金额</th><th>状态</th><th>日期</th></tr></thead>
+        <tbody><tr><td>星辰科技</td><td>企业版</td><td>¥48,000</td><td><span class='pill ok'>已付款</span></td><td>2026-12-24</td></tr><tr><td>蓝鲸零售</td><td>专业版</td><td>¥12,800</td><td><span class='pill ok'>已付款</span></td><td>2026-12-24</td></tr><tr><td>青禾教育</td><td>专业版</td><td>¥12,800</td><td><span class='pill wait'>待确认</span></td><td>2026-12-23</td></tr><tr><td>远山物流</td><td>企业版</td><td>¥48,000</td><td><span class='pill ok'>已付款</span></td><td>2026-12-23</td></tr><tr><td>白鹭文旅</td><td>基础版</td><td>¥3,600</td><td><span class='pill bad'>已逾期</span></td><td>2026-12-21</td></tr><tr><td>恒力制造</td><td>企业版</td><td>¥48,000</td><td><span class='pill ok'>已付款</span></td><td>2026-12-20</td></tr></tbody></table></div>
+    </section>
+    <section class="panel" id="tasks">
+      <div class="panel-head"><h2>待办事项</h2><span class="tag">3 项待处理</span></div>
+      <ul class="todos">
+        <li><label><input type="checkbox"> 审核青禾教育的企业认证资料</label></li>
+        <li><label><input type="checkbox"> 跟进白鹭文旅逾期款项</label></li>
+        <li><label><input type="checkbox"> 发布 12 月产品更新公告</label></li>
+        <li><label><input type="checkbox" checked> <s>导出上周财务对账单</s></label></li>
+      </ul>
+      <h3 style="margin-top:22px">渠道占比</h3>
+      <div class="donut-wrap"><svg viewBox="0 0 120 120" class="donut" role="img" aria-label="渠道占比环形图">
+        <circle cx="60" cy="60" r="48" fill="none" stroke="#e0e7ff" stroke-width="16"/>
+        <circle cx="60" cy="60" r="48" fill="none" stroke="#4f46e5" stroke-width="16" stroke-dasharray="166 302" transform="rotate(-90 60 60)"/>
+        <circle cx="60" cy="60" r="48" fill="none" stroke="#06b6d4" stroke-width="16" stroke-dasharray="75 302" stroke-dashoffset="-166" transform="rotate(-90 60 60)"/>
+      </svg>
+      <ul class="legend"><li><i style="background:#4f46e5"></i>官网直销 55%</li><li><i style="background:#06b6d4"></i>渠道代理 25%</li><li><i style="background:#e0e7ff"></i>其他 20%</li></ul></div>
+    </section>
+  </div>
+
+  <section class="panel" id="users">
+    <div class="panel-head"><h2>用户增长</h2><span class="tag">本月净增 2,418</span></div>
+    <div class="stats">
+      <div><b>96,320</b><span>累计注册</span></div><div><b>18,204</b><span>日活跃</span></div>
+      <div><b>41%</b><span>次日留存</span></div><div><b>¥386</b><span>客单价</span></div>
+    </div>
+    <blockquote class="quote">「上线 DashPro 后，运营每天早上第一件事就是看概览页，异常订单当天就能发现。」—— 某 SaaS 公司运营负责人</blockquote>
+  </section>
+
+  <section class="panel" id="help"><h2>常见问题</h2>
+  <details><summary>数据多久刷新一次？</summary><p>概览指标每 5 分钟自动刷新，报表页可手动点击「导出报表」生成 CSV；接入真实接口后在 main.js 中替换示例数据即可。</p></details><details><summary>如何新增一个菜单页？</summary><p>在 index.html 侧栏 nav 中加一行链接，再复制一个 panel 版块改 id，样式自动生效。</p></details><details><summary>表格数据从哪来？</summary><p>当前为静态示例行。接后端时把 tbody 内容改为接口返回后渲染，分页与筛选建议在服务端完成。</p></details><details><summary>能改成深色主题吗？</summary><p>把 style.css 顶部 :root 的 --bg/--card/--ink 换成深色值即可，侧栏已是深色。</p></details>
+  </section>
+
+  <section class="panel cta-panel" id="settings">
+    <div><h2>把这套后台接到你的业务上</h2><p>替换品牌色与菜单、接上接口，就是你的管理端。需要定制开发？</p></div>
+    <form class="demo-form inline-form"><input required type="email" placeholder="留下工作邮箱"><button class="btn" type="submit">联系我们</button><div class="form-msg"></div></form>
+  </section>
+  <footer class="main-foot">© <span id="year"></span> DashPro · 本站为模板演示，数据均为示例</footer>
+</div></div>
+<script src="assets/js/main.js"></script>
+</body></html>
