@@ -16,6 +16,8 @@ import zipfile
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, Header, HTTPException, Query
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, HTMLResponse, Response
 from pydantic import BaseModel, Field
@@ -369,3 +371,16 @@ def grant_vip(body: GrantVipIn, admin=Depends(require_admin)):
         conn.execute("UPDATE users SET vip_until=? WHERE id=?", (vip_until, user["id"]))
         user = conn.execute("SELECT * FROM users WHERE id=?", (user["id"],)).fetchone()
     return {"user": public_user(user)}
+
+
+# Serve built Vue frontend (app/frontend/dist) when present, SPA fallback.
+DIST_DIR = Path(__file__).resolve().parent.parent / "frontend" / "dist"
+if DIST_DIR.exists():
+    app.mount("/assets", StaticFiles(directory=DIST_DIR / "assets"), name="assets")
+
+    @app.get("/{full_path:path}")
+    def spa(full_path: str):
+        f = DIST_DIR / full_path
+        if full_path and f.is_file():
+            return FileResponse(f)
+        return FileResponse(DIST_DIR / "index.html")
