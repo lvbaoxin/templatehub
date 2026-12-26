@@ -1,20 +1,50 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import { api } from './api.js'
-import { pool, testimonials, faqs } from './content.js'
+import { coverOf, onImgErr } from './images.js'
+import AdminPanel from './AdminPanel.vue'
+import Shop from './demos/Shop.vue'
+import Admin from './demos/Admin.vue'
+import Restaurant from './demos/Restaurant.vue'
+import Medical from './demos/Medical.vue'
+import Corporate from './demos/Corporate.vue'
+import Portfolio from './demos/Portfolio.vue'
+import Blog from './demos/Blog.vue'
+import RealEstate from './demos/RealEstate.vue'
+import Education from './demos/Education.vue'
+import HotelTravel from './demos/HotelTravel.vue'
+import Events from './demos/Events.vue'
+import Landing from './demos/Landing.vue'
+import Construction from './demos/Construction.vue'
+import Photography from './demos/Photography.vue'
+import Health from './demos/Health.vue'
+import Transport from './demos/Transport.vue'
+import ComingSoon from './demos/ComingSoon.vue'
+
+const DEMO = {
+  ecommerce: Shop, admin: Admin, restaurant: Restaurant, medical: Medical,
+  corporate: Corporate, business: Corporate, agency: Corporate,
+  portfolio: Portfolio, personal: Portfolio, resume: Portfolio,
+  blog: Blog, 'real-estate': RealEstate, education: Education,
+  hotel: HotelTravel, travel: HotelTravel, events: Events,
+  'landing-page': Landing, 'one-page': Landing, construction: Construction,
+  photography: Photography, health: Health, transportation: Transport,
+  'coming-soon': ComingSoon,
+}
 
 const templates = ref([]), categories = ref([]), loading = ref(true), error = ref('')
 const query = ref(''), activeCat = ref('all'), activeStack = ref('all')
-const route = ref(parseRoute()), device = ref('desktop'), demoPage = ref('首页')
+const route = ref(parseRoute()), device = ref('desktop')
 
 function parseRoute() {
   const p = location.pathname.split('/').filter(Boolean)
+  if (p[0] === 'admin') return { admin: true }
   return p.length >= 2 ? { cat: p[0], slug: p[1] } : null
 }
 addEventListener('popstate', () => { route.value = parseRoute(); scrollTo(0, 0) })
 function go(t) {
   history.pushState({}, '', `/${t.category}/${t.slug}/`)
-  route.value = parseRoute(); demoPage.value = '首页'; device.value = 'desktop'; scrollTo(0, 0)
+  route.value = parseRoute(); device.value = 'desktop'; scrollTo(0, 0)
 }
 function home() { history.pushState({}, '', '/'); route.value = null; scrollTo(0, 0) }
 
@@ -29,15 +59,31 @@ function stackOf(t, i) {
   if (['admin','ecommerce','landing-page'].includes(t.category)) return STACKS[i % 2 ? 1 : 2]
   return STACKS[i % 3]
 }
-const enriched = computed(() => templates.value.map((t, i) => ({ ...t, stack: stackOf(t, i), flagship: FLAGSHIP.includes(t.slug) })))
+const CAT_CODE = { business:'BIZ', portfolio:'FOLIO', admin:'ADMIN', education:'EDU', ecommerce:'SHOP',
+  restaurant:'FOOD', medical:'MED', 'coming-soon':'SOON', 'one-page':'ONE', 'landing-page':'LAND',
+  corporate:'CORP', agency:'AGCY', travel:'TRIP', hotel:'HOTEL', events:'EVENT', photography:'PHOTO',
+  personal:'ME', resume:'CV', 'real-estate':'ESTATE', health:'HEALTH', construction:'BUILD',
+  transportation:'TRANS', blog:'BLOG' }
+const enriched = computed(() => {
+  const seen = {}
+  return templates.value.map((t, i) => {
+    const stack = stackOf(t, i)
+    const key = stack.id + t.category
+    seen[key] = (seen[key] || 0) + 1
+    return { ...t, stack, flagship: FLAGSHIP.includes(t.slug),
+      code: `#${stack.id.toUpperCase()}-${CAT_CODE[t.category] || 'TPL'}-${String(seen[key]).padStart(2, '0')}`,
+      cover: coverOf(t),
+      badge: t.hot ? 'New' : (i % 4 === 1 ? 'Update' : '') }
+  })
+})
 const catName = s => categories.value.find(c => c.slug === s)?.name || s
 const catCount = s => enriched.value.filter(t => t.category === s).length
 const filtered = computed(() => enriched.value.filter(t =>
   (activeCat.value === 'all' || t.category === activeCat.value) &&
   (activeStack.value === 'all' || t.stack.id === activeStack.value) &&
-  (!query.value || (t.title + t.brand + t.description + t.tags.join(' ')).toLowerCase().includes(query.value.toLowerCase()))
+  (!query.value || (t.title + t.brand + t.description + t.tags.join(' ') + t.code).toLowerCase().includes(query.value.toLowerCase()))
 ))
-const current = computed(() => route.value ? enriched.value.find(t => t.slug === route.value.slug) : null)
+const current = computed(() => route.value?.slug ? enriched.value.find(t => t.slug === route.value.slug) : null)
 
 onMounted(async () => {
   try {
@@ -50,103 +96,25 @@ onMounted(async () => {
 </script>
 
 <template>
+  <!-- 站长后台 /admin（前台无入口） -->
+  <AdminPanel v-if="route?.admin" :templates="enriched" :categories="categories" />
+
   <!-- 演示页 /分类slug/模板slug/ -->
-  <div v-if="current" class="demo-wrap">
+  <div v-else-if="current" class="demo-wrap">
     <header class="demo-bar">
       <button class="back" @click="home">← 返回模板库</button>
       <div class="demo-title"><strong>{{ current.brand }} · {{ current.title }}</strong>
-        <span class="badge">{{ current.stack.label }}</span><span class="badge soft">{{ catName(current.category) }}</span></div>
+        <span class="badge">{{ current.stack.label }}</span><span class="badge soft">{{ catName(current.category) }}</span>
+        <span class="badge soft">{{ current.code }}</span></div>
       <div class="devices">
         <button v-for="d in [['desktop','桌面'],['tablet','平板'],['mobile','手机']]" :key="d[0]"
           :class="{ on: device === d[0] }" @click="device = d[0]">{{ d[1] }}</button>
       </div>
     </header>
     <div class="demo-stage">
-      <div class="demo-frame" :class="device" :style="{ '--bg': current.palette.bg, '--ink': current.palette.ink, '--acc': current.palette.accent, '--soft': current.palette.soft }">
-        <nav class="site-nav">
-          <strong class="logo">{{ current.brand }}</strong>
-          <div class="nav-links">
-            <a v-for="p in current.pages" :key="p" :class="{ on: demoPage === p }" @click="demoPage = p">{{ p }}</a>
-          </div>
-          <button class="site-btn sm">立即咨询</button>
-        </nav>
-        <section class="hero" :class="current.layout">
-          <div class="hero-text">
-            <span class="eyebrow">{{ current.tags.join(' · ') }}</span>
-            <h1>{{ current.tagline }}</h1>
-            <p>{{ current.description }}</p>
-            <div class="hero-cta"><button class="site-btn">免费获取方案</button><button class="site-btn ghost">查看案例 ↓</button></div>
-            <div class="hero-points"><span>✓ 响应式适配</span><span>✓ 源码交付</span><span>✓ 快速上线</span></div>
-          </div>
-          <div class="hero-art" aria-hidden="true">
-            <div class="art-card main"><div class="art-bar"></div><div class="art-line w70"></div><div class="art-line w45"></div>
-              <div class="art-grid"><i></i><i></i><i></i></div>
-              <div class="art-chart"><i style="height:38%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:85%"></i><i style="height:70%"></i></div></div>
-            <div class="art-card float">★ 4.9 客户评分</div>
-          </div>
-        </section>
-        <section class="stats">
-          <div v-for="s in pool(current).stats" :key="s[1]"><strong>{{ s[0] }}</strong><span>{{ s[1] }}</span></div>
-        </section>
-        <section class="block">
-          <h2>{{ pool(current).unit }}</h2><p class="sub">精选{{ catName(current.category) }}核心内容，信息完整、排版克制，替换文案即可上线。</p>
-          <div class="grid3">
-            <article v-for="(it, i) in pool(current).items" :key="it[0]" class="card">
-              <div class="thumb" :style="{ background: `linear-gradient(135deg, ${current.palette.accent}, ${current.palette.soft})` }"><span>{{ String(i + 1).padStart(2, '0') }}</span></div>
-              <h3>{{ it[0] }}</h3><p>{{ it[1] }}</p><footer>{{ it[2] }}</footer>
-            </article>
-          </div>
-        </section>
-        <section class="block tint">
-          <h2>精选案例</h2><p class="sub">真实项目结构与成果指标，方便快速建立信任。</p>
-          <div class="grid3">
-            <article v-for="c in pool(current).cases" :key="c[0]" class="case">
-              <div class="thumb wide" :style="{ background: `linear-gradient(120deg, ${current.palette.ink}, ${current.palette.accent})` }"></div>
-              <h3>{{ c[0] }}</h3><p>{{ c[1] }}</p><span class="metric">{{ c[2] }}</span>
-            </article>
-          </div>
-        </section>
-        <section class="block">
-          <h2>模板特性</h2>
-          <div class="features"><span v-for="f in current.features" :key="f">✓ {{ f }}</span></div>
-        </section>
-        <section class="block tint">
-          <h2>客户评价</h2>
-          <div class="grid3">
-            <blockquote v-for="t in testimonials" :key="t[0]"><div class="stars">★★★★★</div><p>“{{ t[1] }}”</p><cite>{{ t[0] }}</cite></blockquote>
-          </div>
-        </section>
-        <section class="block">
-          <h2>方案与价格</h2><p class="sub">三档方案清晰对比，中间档高亮推荐。</p>
-          <div class="grid3 pricing">
-            <article v-for="(p, i) in pool(current).plans" :key="p[0]" :class="{ hot: i === 1 }">
-              <span v-if="i === 1" class="rec">推荐</span><h3>{{ p[0] }}</h3><strong class="price">{{ p[1] }}</strong>
-              <ul><li v-for="x in p.slice(2)" :key="x">✓ {{ x }}</li></ul>
-              <button class="site-btn" :class="{ ghost: i !== 1 }">选择{{ p[0] }}</button>
-            </article>
-          </div>
-        </section>
-        <section class="block tint">
-          <h2>常见问题</h2>
-          <details v-for="f in faqs(current)" :key="f[0]"><summary>{{ f[0] }}</summary><p>{{ f[1] }}</p></details>
-        </section>
-        <section class="block contact">
-          <div><h2>联系我们</h2><p>工作日 9:00–18:00，留言后 30 分钟内回复。</p>
-            <p>📞 400-888-0000<br>✉️ hello@example.com<br>📍 上海市浦东新区示例路 88 号</p></div>
-          <form @submit.prevent>
-            <input placeholder="您的姓名" required><input placeholder="手机号 / 微信" required>
-            <select><option>咨询模板</option><option>定制开发</option><option>其他合作</option></select>
-            <textarea rows="3" placeholder="简单描述您的需求"></textarea>
-            <button class="site-btn">提交咨询</button>
-          </form>
-        </section>
-        <footer class="site-footer">
-          <div><strong>{{ current.brand }}</strong><p>{{ current.tagline }}</p></div>
-          <div><h4>快速导航</h4><a v-for="p in current.pages" :key="p">{{ p }}</a></div>
-          <div><h4>服务支持</h4><a>使用文档</a><a>更新日志</a><a>常见问题</a><a>联系我们</a></div>
-          <div><h4>关注我们</h4><a>微信公众号</a><a>知乎</a><a>掘金</a><a>GitHub</a></div>
-          <p class="copy">© 2026 {{ current.brand }} · {{ current.title }} v{{ current.version }} · 更新于 {{ current.updatedAt }}</p>
-        </footer>
+      <div class="demo-frame" :class="device"
+        :style="{ '--bg': current.palette.bg, '--ink': current.palette.ink, '--acc': current.palette.accent, '--soft': current.palette.soft }">
+        <component :is="DEMO[current.category] || Corporate" :t="current" />
       </div>
     </div>
   </div>
@@ -190,19 +158,19 @@ onMounted(async () => {
         <p v-else-if="error" class="tip err">加载失败：{{ error }}</p>
         <p v-else-if="!filtered.length" class="tip">没有符合条件的模板，换个关键词试试。</p>
         <article v-for="t in filtered" :key="t.slug" class="tpl-card">
-          <div class="cover" :style="{ '--bg': t.palette.bg, '--ink': t.palette.ink, '--acc': t.palette.accent, '--soft': t.palette.soft }" @click="go(t)">
-            <div class="mini-nav"><b>{{ t.brand }}</b><i></i><i></i><i></i><em></em></div>
-            <div class="mini-hero">
-              <div><span class="mini-tag">{{ t.tags[0] }}</span><strong>{{ t.tagline }}</strong>
-                <div class="mini-lines"><i></i><i class="s"></i></div><em class="mini-btn"></em></div>
-              <div class="mini-art"><i></i><i></i><i></i></div>
+          <div class="cover" @click="go(t)">
+            <img :src="t.cover" loading="lazy" @error="onImgErr" :alt="t.title">
+            <span v-if="t.badge" class="corner" :class="t.badge.toLowerCase()">{{ t.badge }}</span>
+            <div class="cover-text">
+              <strong>{{ t.brand }}</strong>
+              <span>{{ t.tagline }}</span>
+              <em>{{ t.stack.label }} · {{ t.pages.length }} 个页面</em>
             </div>
-            <div class="mini-cards"><i></i><i></i><i></i></div>
             <span class="cover-hover">点击在线演示</span>
           </div>
           <div class="tpl-body">
             <h2 @click="go(t)">{{ t.brand }} · {{ t.title }}</h2>
-            <p class="meta">更新于 {{ t.updatedAt }} · v{{ t.version }} · {{ catName(t.category) }} · {{ t.pages.length }} 个页面</p>
+            <p class="meta">更新于 {{ t.updatedAt }} · v{{ t.version }} · {{ catName(t.category) }} · {{ t.pages.length }} 个页面 · {{ t.code }}</p>
             <p class="desc">{{ t.description }}</p>
             <div class="badges"><span class="badge">{{ t.stack.label }}</span>
               <span v-if="t.flagship" class="badge gold">独立源码包</span>
@@ -219,7 +187,7 @@ onMounted(async () => {
     <section id="delivery" class="wrap info">
       <h2>购买与交付说明</h2>
       <div class="info-grid">
-        <article><h3>如何获取源码</h3><p>浏览模板并在线演示，确认效果后联系站长，告知模板名称即可获取对应源码包。</p></article>
+        <article><h3>如何获取源码</h3><p>浏览模板并在线演示，确认效果后联系站长，告知模板编号即可获取对应源码包。</p></article>
         <article><h3>交付内容</h3><p>完整源码压缩包（.zip）+ README 启动教程 + 素材图片，解压后按教程即可本地运行。</p></article>
         <article><h3>运行环境</h3><p>HTML 版双击 index.html 运行；Vue / React 版需要 Node 18+，npm install 后一键启动。</p></article>
         <article><h3>授权说明</h3><p>源码可用于一个最终项目商用，可自由修改；不可转售、再分发模板本身。</p></article>

@@ -326,7 +326,7 @@ def download(slug: str, user=Depends(require_user)):
     t = BY_SLUG.get(slug)
     if not t:
         raise HTTPException(404, "模板不存在")
-    if t["tier"] == "vip" and not public_user(user)["isVip"]:
+    if t["tier"] == "vip" and not public_user(user)["isVip"] and not is_admin(user):
         raise HTTPException(403, "VIP 模板，开通 VIP 后可下载")
     with db() as conn:
         conn.execute(
@@ -347,9 +347,20 @@ def download(slug: str, user=Depends(require_user)):
                     zf.write(f, f"{slug}/{f.relative_to(folder)}")
         return Response(buf.getvalue(), media_type="application/zip",
                         headers={"Content-Disposition": f'attachment; filename="{slug}-template.zip"'})
-    return HTMLResponse(
-        simple_html(t),
-        headers={"Content-Disposition": f'attachment; filename="{slug}-template.html"'})
+    # 非旗舰套：打包 zip（index.html + README），与旗舰统一 zip 交付
+    buf = io.BytesIO()
+    readme = (
+        f"# {t['brand']} · {t['title']}\n\n"
+        f"{t['description']}\n\n"
+        "## 使用方法\n\n双击 index.html 即可在浏览器打开。\n"
+        "改品牌名、文案、配色：直接编辑 index.html 中的文字与 CSS 变量。\n\n"
+        "## 授权\n\n可用于一个最终项目商用，可自由修改；不可转售、再分发模板本身。\n"
+    )
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as zf:
+        zf.writestr(f"{slug}/index.html", simple_html(t))
+        zf.writestr(f"{slug}/README.md", readme)
+    return Response(buf.getvalue(), media_type="application/zip",
+                    headers={"Content-Disposition": f'attachment; filename="{slug}-template.zip"'})
 
 
 @app.get("/api/admin/users")
