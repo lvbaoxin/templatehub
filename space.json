@@ -1,0 +1,8 @@
+{
+  "description": "模板库网站，分类列表详情预览下载登录VIP",
+  "entry": "client/dist/index.html",
+  "name": "TemplateHub模板库",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "templatehubmo-ban-ku"
+}
