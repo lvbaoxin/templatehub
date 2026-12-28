@@ -118,6 +118,48 @@
   ],
   "templates": [
     {
+      "slug": "qingye-creative",
+      "brand": "晴野创意",
+      "title": "数字营销创意机构",
+      "category": "agency",
+      "tier": "vip",
+      "hot": true,
+      "tagline": "让好产品被点开、被记住、被买走",
+      "description": "数字营销机构多页模板：案例、服务、流程、广告审稿、效果测量、写简报 7 页齐全，含漏斗估算、裁切预览、简报生成等交互。",
+      "palette": {
+        "bg": "#fff7e8",
+        "ink": "#173f3a",
+        "accent": "#ff6b4a",
+        "soft": "#ffe9b8"
+      },
+      "layout": "split",
+      "font": "sans",
+      "pages": [
+        "首页",
+        "案例作品",
+        "服务",
+        "合作流程",
+        "广告审稿",
+        "效果测量",
+        "写简报"
+      ],
+      "features": [
+        "7页完整",
+        "漏斗估算器",
+        "广告裁切预览",
+        "简报生成器",
+        "报价切换"
+      ],
+      "tags": [
+        "机构",
+        "营销",
+        "广告",
+        "创意"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-28"
+    },
+    {
       "slug": "nova-home",
       "brand": "NOVA",
       "title": "现代极简家居官网模板",
