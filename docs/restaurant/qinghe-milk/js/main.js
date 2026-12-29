@@ -1,1 +1,1 @@
-document.querySelectorAll('.num').forEach(e=>{let t=+e.dataset.n,i=0;let s=setInterval(()=>{i+=Math.ceil(t/50);if(i>=t){i=t;clearInterval(s)}e.textContent=i},30)});
+document.querySelectorAll('.plist a').forEach(a=>a.onclick=e=>{e.preventDefault();document.querySelectorAll('.plist a').forEach(x=>x.classList.remove('on'));a.classList.add('on');document.querySelector('.hero h1').textContent=a.textContent})
