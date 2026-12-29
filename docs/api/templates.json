@@ -1,2001 +1,2227 @@
 {
-  "total": 55,
-  "templates": [
-    {
-      "slug": "qinghe-milk",
-      "brand": "青禾牧场",
-      "title": "鲜牛奶品牌官网模板",
-      "category": "restaurant",
-      "tier": "vip",
-      "hot": true,
-      "tagline": "牧场在身边，牛奶当然鲜",
-      "description": "鲜牛奶品牌6页模板：大图首页、明星产品、智慧牧场数据、品牌故事、走进牧场、新闻与产品详情，含数字滚动。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#173a2e",
-        "accent": "#0b6b4f",
-        "soft": "#e9f6ef"
-      },
-      "layout": "split",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "品牌故事",
-        "走进牧场",
-        "新闻中心",
-        "新闻详情",
-        "产品展示"
-      ],
-      "features": [
-        "6页完整",
-        "智慧牧场数据",
-        "产品卡片",
-        "一杯牛奶诞生"
-      ],
-      "tags": [
-        "牛奶",
-        "乳业",
-        "牧场",
-        "食品"
-      ],
-      "version": "1.0.0",
-      "updatedAt": "2026-12-29"
-    },
-    {
-      "slug": "qingye-creative",
-      "brand": "晴野创意",
-      "title": "数字营销创意机构",
-      "category": "agency",
-      "tier": "vip",
-      "hot": true,
-      "tagline": "让它被点开",
-      "description": "数字营销机构 28 页模板：扇形卡片首页、3 案例、3 目标页、6 服务页、机构/流程/工作室、4 指南、规划器与表单，含轮播、漏斗、裁切与简报交互。",
-      "palette": {
-        "bg": "#fff7e8",
-        "ink": "#173f3a",
-        "accent": "#ff6b4a",
-        "soft": "#ffe9b8"
-      },
-      "layout": "split",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "案例索引",
-        "泡泡岛汽水",
-        "夜绽花园",
-        "折光灯具",
-        "发布新品",
-        "卖票",
-        "预约到店",
-        "服务",
-        "品牌策略",
-        "社媒投放",
-        "产品摄影",
-        "广告文案",
-        "落地页",
-        "效果测量",
-        "关于我们",
-        "合作流程",
-        "工作室",
-        "写简报",
-        "寄样品",
-        "审广告",
-        "查落地页",
-        "项目规划",
-        "开始项目",
-        "联系我们",
-        "隐私政策",
-        "服务条款",
-        "404"
-      ],
-      "features": [
-        "28页完整",
-        "扇形卡片轮播",
-        "下拉导航",
-        "漏斗测量",
-        "广告裁切",
-        "简报生成",
-        "深色模式"
-      ],
-      "tags": [
-        "机构",
-        "营销",
-        "广告",
-        "创意"
-      ],
-      "version": "2.0.0",
-      "updatedAt": "2026-12-28"
-    },
-    {
-      "slug": "nova-home",
-      "brand": "NOVA",
-      "title": "现代极简家居官网模板",
-      "category": "corporate",
-      "tier": "vip",
-      "hot": true,
-      "tagline": "让空间回归生活本真",
-      "description": "家居装饰 / 企业官网 / 品牌展示。米白底色配衬线大标题，产品系列、设计案例、关于我们、联系我们五页齐全，适合家居、软装、生活方式品牌。",
-      "palette": {
-        "bg": "#faf7f2",
-        "ink": "#292524",
-        "accent": "#8a6d4b",
-        "soft": "#ece3d4"
-      },
-      "layout": "split",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "产品系列",
-        "设计案例",
-        "关于我们",
-        "联系我们"
-      ],
-      "features": [
-        "响应式布局",
-        "产品系列展示",
-        "案例画廊",
-        "预约咨询表单",
-        "数据统计区块"
-      ],
-      "tags": [
-        "家居",
-        "企业官网",
-        "品牌展示",
-        "极简"
-      ],
-      "version": "2.4.1",
-      "updatedAt": "2026-12-20"
-    },
-    {
-      "slug": "apex-consult",
-      "brand": "APEX",
-      "title": "商务咨询公司官网",
-      "category": "business",
-      "tier": "vip",
-      "hot": true,
-      "tagline": "为增长而生的战略伙伴",
-      "description": "深蓝商务风，服务、案例、团队、洞察四栏齐备，适合咨询、律所、财税等专业服务机构。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#0f2440",
-        "accent": "#1d4ed8",
-        "soft": "#e3ecfb"
-      },
-      "layout": "split",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "服务",
-        "案例",
-        "团队",
-        "联系我们"
-      ],
-      "features": [
-        "响应式布局",
-        "服务卡片",
-        "案例列表",
-        "团队成员",
-        "咨询表单"
-      ],
-      "tags": [
-        "咨询",
-        "商务",
-        "企业服务"
-      ],
-      "version": "1.8.0",
-      "updatedAt": "2026-12-18"
-    },
-    {
-      "slug": "launchpad",
-      "brand": "LaunchPad",
-      "title": "初创公司商务站",
-      "category": "business",
-      "tier": "free",
-      "tagline": "把想法，发射出去",
-      "description": "明快渐变风初创站，产品亮点、定价、FAQ 一页讲清，适合新产品冷启动。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#1e1b4b",
-        "accent": "#7c3aed",
-        "soft": "#ede9fe"
-      },
-      "layout": "center",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "功能",
-        "定价",
-        "常见问题"
-      ],
-      "features": [
-        "响应式布局",
-        "定价表",
-        "FAQ 折叠",
-        "邮件订阅"
-      ],
-      "tags": [
-        "初创",
-        "SaaS",
-        "产品"
-      ],
-      "version": "1.2.0",
-      "updatedAt": "2026-12-15"
-    },
-    {
-      "slug": "folio-studio",
-      "brand": "FOLIO",
-      "title": "摄影师暗黑作品集",
-      "category": "portfolio",
-      "tier": "vip",
-      "hot": true,
-      "tagline": "用光影说话",
-      "description": "全屏暗色画廊，作品网格 + 大图详情，适合摄影师、视觉艺术家。",
-      "palette": {
-        "bg": "#101010",
-        "ink": "#f5f5f4",
-        "accent": "#d4a24e",
-        "soft": "#262626"
-      },
-      "layout": "grid",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "作品",
-        "关于",
-        "预约拍摄"
-      ],
-      "features": [
-        "暗色主题",
-        "作品画廊",
-        "分类筛选",
-        "预约表单"
-      ],
-      "tags": [
-        "摄影",
-        "作品集",
-        "暗色"
-      ],
-      "version": "3.0.2",
-      "updatedAt": "2026-12-21"
-    },
-    {
-      "slug": "atelier-works",
-      "brand": "Atelier",
-      "title": "设计师作品集",
-      "category": "portfolio",
-      "tier": "free",
-      "tagline": "少即是多",
-      "description": "留白充足的极简作品集，项目列表与详情页，适合 UI/平面设计师接私活展示。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#171717",
-        "accent": "#171717",
-        "soft": "#f0f0ee"
-      },
-      "layout": "minimal",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "项目",
-        "关于我",
-        "联系"
-      ],
-      "features": [
-        "极简排版",
-        "项目列表",
-        "技能标签",
-        "联系表单"
-      ],
-      "tags": [
-        "设计师",
-        "作品集",
-        "极简"
-      ],
-      "version": "1.5.0",
-      "updatedAt": "2026-12-12"
-    },
-    {
-      "slug": "dashpro",
-      "brand": "DashPro",
-      "title": "数据管理后台",
-      "category": "admin",
-      "tier": "vip",
-      "hot": true,
-      "tagline": "数据，一目了然",
-      "description": "侧边栏 + 数据卡片 + 图表区 + 表格的完整后台骨架，适合 SaaS 管理端、数据平台。",
-      "palette": {
-        "bg": "#f6f7fb",
-        "ink": "#141a2e",
-        "accent": "#4f46e5",
-        "soft": "#e0e7ff"
-      },
-      "layout": "sidebar",
-      "font": "sans",
-      "pages": [
-        "概览",
-        "数据报表",
-        "用户管理",
-        "设置"
-      ],
-      "features": [
-        "侧边导航",
-        "数据卡片",
-        "图表占位",
-        "数据表格",
-        "深色侧栏"
-      ],
-      "tags": [
-        "后台",
-        "数据",
-        "SaaS"
-      ],
-      "version": "4.1.0",
-      "updatedAt": "2026-12-22"
-    },
-    {
-      "slug": "adminlite",
-      "brand": "AdminLite",
-      "title": "轻量后台框架",
-      "category": "admin",
-      "tier": "free",
-      "tagline": "小而快的后台骨架",
-      "description": "单文件轻量后台，菜单、列表、表单页齐全，适合内部工具快速起步。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#1f2937",
-        "accent": "#0f766e",
-        "soft": "#ccfbf1"
-      },
-      "layout": "sidebar",
-      "font": "sans",
-      "pages": [
-        "工作台",
-        "列表页",
-        "表单页",
-        "设置"
-      ],
-      "features": [
-        "侧边导航",
-        "列表页",
-        "表单页",
-        "面包屑"
-      ],
-      "tags": [
-        "后台",
-        "框架",
-        "工具"
-      ],
-      "version": "1.9.3",
-      "updatedAt": "2026-12-10"
-    },
-    {
-      "slug": "eduspark",
-      "brand": "EduSpark",
-      "title": "在线教育平台",
-      "category": "education",
-      "tier": "vip",
-      "tagline": "点燃每一次学习",
-      "description": "课程卡片、讲师介绍、学习路径，适合网课、培训机构招生站。",
-      "palette": {
-        "bg": "#fffdf7",
-        "ink": "#3b2f13",
-        "accent": "#f59e0b",
-        "soft": "#fef3c7"
-      },
-      "layout": "grid",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "课程",
-        "讲师",
-        "关于我们"
-      ],
-      "features": [
-        "课程卡片",
-        "讲师列表",
-        "试听预约",
-        "价格方案"
-      ],
-      "tags": [
-        "教育",
-        "网课",
-        "培训"
-      ],
-      "version": "2.1.0",
-      "updatedAt": "2026-12-17"
-    },
-    {
-      "slug": "campus",
-      "brand": "Campus",
-      "title": "校园课程站",
-      "category": "education",
-      "tier": "free",
-      "tagline": "青春的课堂",
-      "description": "清新校园风，社团、课程、活动公告，适合学校与社团主页。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#14532d",
-        "accent": "#16a34a",
-        "soft": "#dcfce7"
-      },
-      "layout": "split",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "课程",
-        "社团活动",
-        "通知公告"
-      ],
-      "features": [
-        "公告列表",
-        "活动卡片",
-        "课程表占位"
-      ],
-      "tags": [
-        "校园",
-        "学校",
-        "社团"
-      ],
-      "version": "1.1.0",
-      "updatedAt": "2026-12-08"
-    },
-    {
-      "slug": "shopwave",
-      "brand": "ShopWave",
-      "title": "电商商城模板",
-      "category": "ecommerce",
-      "tier": "vip",
-      "hot": true,
-      "tagline": "好物，浪潮来袭",
-      "description": "商品网格、分类导航、促销横幅、购物车抽屉占位，适合品牌商城与集合店。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#18181b",
-        "accent": "#e11d48",
-        "soft": "#ffe4e6"
-      },
-      "layout": "grid",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "全部商品",
-        "商品详情",
-        "购物车"
-      ],
-      "features": [
-        "商品网格",
-        "分类筛选",
-        "促销区",
-        "购物车占位",
-        "价格标签"
-      ],
-      "tags": [
-        "电商",
-        "商城",
-        "购物"
-      ],
-      "version": "3.2.0",
-      "updatedAt": "2026-12-23"
-    },
-    {
-      "slug": "minimart",
-      "brand": "MiniMart",
-      "title": "小型网店模板",
-      "category": "ecommerce",
-      "tier": "free",
-      "tagline": "小店也有大生意",
-      "description": "轻量小店：商品列表 + 下单说明，适合手作、农产品、个人小店。",
-      "palette": {
-        "bg": "#fffaf3",
-        "ink": "#431407",
-        "accent": "#ea580c",
-        "soft": "#ffedd5"
-      },
-      "layout": "grid",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "商品",
-        "关于小店"
-      ],
-      "features": [
-        "商品列表",
-        "下单说明",
-        "店主介绍"
-      ],
-      "tags": [
-        "小店",
-        "手作",
-        "电商"
-      ],
-      "version": "1.3.1",
-      "updatedAt": "2026-12-09"
-    },
-    {
-      "slug": "savor",
-      "brand": "SAVOR",
-      "title": "高端餐厅官网",
-      "category": "restaurant",
-      "tier": "vip",
-      "tagline": "味觉的仪式感",
-      "description": "暗色衬线高级感，菜单、主厨、预订三页，适合西餐、法餐、精品餐厅。",
-      "palette": {
-        "bg": "#171310",
-        "ink": "#f5efe6",
-        "accent": "#c19a5b",
-        "soft": "#2b2119"
-      },
-      "layout": "center",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "菜单",
-        "主厨",
-        "预订"
-      ],
-      "features": [
-        "暗色主题",
-        "菜单排版",
-        "在线预订表单",
-        "主厨介绍"
-      ],
-      "tags": [
-        "餐厅",
-        "西餐",
-        "高端"
-      ],
-      "version": "2.0.0",
-      "updatedAt": "2026-12-19"
-    },
-    {
-      "slug": "noodlebar",
-      "brand": "小馆面屋",
-      "title": "餐饮小馆单页站",
-      "category": "restaurant",
-      "tier": "free",
-      "tagline": "一碗面的功夫",
-      "description": "暖色烟火气单页：招牌菜、菜单、地址营业时间，适合面馆、小吃店。",
-      "palette": {
-        "bg": "#fff8ec",
-        "ink": "#451a03",
-        "accent": "#b45309",
-        "soft": "#fde8c8"
-      },
-      "layout": "center",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "菜单",
-        "到店指南"
-      ],
-      "features": [
-        "招牌菜展示",
-        "菜单列表",
-        "营业时间"
-      ],
-      "tags": [
-        "餐饮",
-        "面馆",
-        "小吃"
-      ],
-      "version": "1.0.4",
-      "updatedAt": "2026-12-07"
-    },
-    {
-      "slug": "medcare",
-      "brand": "MedCare",
-      "title": "医疗诊所官网",
-      "category": "medical",
-      "tier": "vip",
-      "tagline": "专业，值得托付",
-      "description": "清爽医疗蓝，科室、医生、在线预约，适合诊所、口腔、医美机构。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#0c2d48",
-        "accent": "#0284c7",
-        "soft": "#e0f2fe"
-      },
-      "layout": "split",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "科室",
-        "医生团队",
-        "在线预约"
-      ],
-      "features": [
-        "科室列表",
-        "医生卡片",
-        "预约表单",
-        "就诊指南"
-      ],
-      "tags": [
-        "医疗",
-        "诊所",
-        "预约"
-      ],
-      "version": "2.3.0",
-      "updatedAt": "2026-12-16"
-    },
-    {
-      "slug": "clinic-plus",
-      "brand": "Clinic+",
-      "title": "社区诊所模板",
-      "category": "medical",
-      "tier": "free",
-      "tagline": "家门口的健康守门人",
-      "description": "亲和绿色系，服务项目与排班表，适合社区诊所、药房。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#052e16",
-        "accent": "#059669",
-        "soft": "#d1fae5"
-      },
-      "layout": "split",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "服务项目",
-        "医生排班"
-      ],
-      "features": [
-        "服务列表",
-        "排班表",
-        "联系方式"
-      ],
-      "tags": [
-        "诊所",
-        "社区",
-        "健康"
-      ],
-      "version": "1.2.2",
-      "updatedAt": "2026-12-06"
-    },
-    {
-      "slug": "soonify",
-      "brand": "Soonify",
-      "title": "即将上线倒计时页",
-      "category": "coming-soon",
-      "tier": "free",
-      "tagline": "好事，正在发生",
-      "description": "倒计时 + 邮箱收集的预热页，新产品上线前先攒一波关注。",
-      "palette": {
-        "bg": "#0b1020",
-        "ink": "#eef2ff",
-        "accent": "#818cf8",
-        "soft": "#1e2440"
-      },
-      "layout": "center",
-      "font": "sans",
-      "pages": [
-        "预热页"
-      ],
-      "features": [
-        "倒计时",
-        "邮箱订阅",
-        "社交链接"
-      ],
-      "tags": [
-        "预热",
-        "倒计时",
-        "上线"
-      ],
-      "version": "1.0.0",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "slug": "onepage-pro",
-      "brand": "OnePage",
-      "title": "单页产品站",
-      "category": "one-page",
-      "tier": "vip",
-      "tagline": "一页，讲清一个产品",
-      "description": "锚点导航的长单页：亮点、参数、评价、购买区，适合硬件与单品推广。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#111827",
-        "accent": "#2563eb",
-        "soft": "#dbeafe"
-      },
-      "layout": "center",
-      "font": "sans",
-      "pages": [
-        "产品页"
-      ],
-      "features": [
-        "锚点导航",
-        "参数表",
-        "用户评价",
-        "购买区"
-      ],
-      "tags": [
-        "单页",
-        "产品",
-        "推广"
-      ],
-      "version": "1.6.0",
-      "updatedAt": "2026-12-14"
-    },
-    {
-      "slug": "pulse-landing",
-      "brand": "Pulse",
-      "title": "SaaS 落地页",
-      "category": "landing-page",
-      "tier": "vip",
-      "hot": true,
-      "tagline": "让团队的心跳同频",
-      "description": "高转化落地页结构：主张、功能、客户 Logo 墙、定价、CTA，适合 SaaS 投放。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#171321",
-        "accent": "#9333ea",
-        "soft": "#f3e8ff"
-      },
-      "layout": "center",
-      "font": "sans",
-      "pages": [
-        "落地页",
-        "定价",
-        "客户案例"
-      ],
-      "features": [
-        "转化结构",
-        "定价表",
-        "客户墙",
-        "注册表单"
-      ],
-      "tags": [
-        "落地页",
-        "SaaS",
-        "转化"
-      ],
-      "version": "2.5.1",
-      "updatedAt": "2026-12-24"
-    },
-    {
-      "slug": "appdrop",
-      "brand": "AppDrop",
-      "title": "App 下载落地页",
-      "category": "landing-page",
-      "tier": "free",
-      "tagline": "口袋里的新朋友",
-      "description": "手机框展示 + 双平台下载按钮，适合 App 推广页。",
-      "palette": {
-        "bg": "#f0fdfa",
-        "ink": "#042f2e",
-        "accent": "#0d9488",
-        "soft": "#ccfbf1"
-      },
-      "layout": "split",
-      "font": "sans",
-      "pages": [
-        "下载页",
-        "功能介绍"
-      ],
-      "features": [
-        "手机框展示",
-        "下载按钮",
-        "功能列表"
-      ],
-      "tags": [
-        "App",
-        "下载",
-        "推广"
-      ],
-      "version": "1.4.0",
-      "updatedAt": "2026-12-11"
-    },
-    {
-      "slug": "corpvista",
-      "brand": "CorpVista",
-      "title": "集团企业官网",
-      "category": "corporate",
-      "tier": "free",
-      "tagline": "远见，成就格局",
-      "description": "稳重大气的集团官网：业务板块、新闻中心、投资者关系占位。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#1c2733",
-        "accent": "#0e7490",
-        "soft": "#e0f2f7"
-      },
-      "layout": "split",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "业务板块",
-        "新闻中心",
-        "关于集团"
-      ],
-      "features": [
-        "业务板块",
-        "新闻列表",
-        "集团介绍"
-      ],
-      "tags": [
-        "集团",
-        "企业",
-        "官网"
-      ],
-      "version": "1.7.0",
-      "updatedAt": "2026-12-13"
-    },
-    {
-      "slug": "agencyx",
-      "brand": "AGENCY X",
-      "title": "创意代理机构",
-      "category": "agency",
-      "tier": "vip",
-      "tagline": "我们制造注意力",
-      "description": "大胆排版的广告/设计机构站，案例墙与服务清单，气场拉满。",
-      "palette": {
-        "bg": "#0a0a0a",
-        "ink": "#fafafa",
-        "accent": "#facc15",
-        "soft": "#1f1f1f"
-      },
-      "layout": "dark",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "案例",
-        "服务",
-        "加入我们"
-      ],
-      "features": [
-        "暗色主题",
-        "案例墙",
-        "大字排版",
-        "招聘页"
-      ],
-      "tags": [
-        "机构",
-        "广告",
-        "创意"
-      ],
-      "version": "2.2.0",
-      "updatedAt": "2026-12-18"
-    },
-    {
-      "slug": "travelgo",
-      "brand": "TravelGo",
-      "title": "旅行预订站",
-      "category": "travel",
-      "tier": "vip",
-      "tagline": "世界那么大，去看看",
-      "description": "目的地卡片、线路详情、预订表单，适合旅行社与定制游。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#082f2e",
-        "accent": "#0891b2",
-        "soft": "#cffafe"
-      },
-      "layout": "grid",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "目的地",
-        "线路详情",
-        "预订"
-      ],
-      "features": [
-        "目的地卡片",
-        "线路列表",
-        "预订表单",
-        "价格标签"
-      ],
-      "tags": [
-        "旅游",
-        "旅行社",
-        "预订"
-      ],
-      "version": "2.0.3",
-      "updatedAt": "2026-12-17"
-    },
-    {
-      "slug": "stayinn",
-      "brand": "STAY INN",
-      "title": "精品酒店官网",
-      "category": "hotel",
-      "tier": "vip",
-      "tagline": "住进风景里",
-      "description": "衬线优雅风，房型、设施、预订入口，适合精品酒店与民宿。",
-      "palette": {
-        "bg": "#fbf8f3",
-        "ink": "#2e2620",
-        "accent": "#97795a",
-        "soft": "#efe6da"
-      },
-      "layout": "split",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "房型",
-        "设施服务",
-        "预订"
-      ],
-      "features": [
-        "房型列表",
-        "设施介绍",
-        "预订表单",
-        "画廊"
-      ],
-      "tags": [
-        "酒店",
-        "民宿",
-        "预订"
-      ],
-      "version": "1.9.0",
-      "updatedAt": "2026-12-15"
-    },
-    {
-      "slug": "eventia",
-      "brand": "Eventia",
-      "title": "会议活动站",
-      "category": "events",
-      "tier": "free",
-      "tagline": "一场值得赴约的相聚",
-      "description": "议程、嘉宾、报名表，适合峰会、沙龙、发布会活动页。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#2a0a2e",
-        "accent": "#c026d3",
-        "soft": "#fae8ff"
-      },
-      "layout": "center",
-      "font": "sans",
-      "pages": [
-        "活动首页",
-        "议程",
-        "嘉宾",
-        "报名"
-      ],
-      "features": [
-        "议程表",
-        "嘉宾卡片",
-        "报名表单",
-        "倒计时"
-      ],
-      "tags": [
-        "活动",
-        "会议",
-        "报名"
-      ],
-      "version": "1.3.0",
-      "updatedAt": "2026-12-09"
-    },
-    {
-      "slug": "lenscraft",
-      "brand": "LensCraft",
-      "title": "摄影工作室",
-      "category": "photography",
-      "tier": "vip",
-      "tagline": "定格每一个瞬间",
-      "description": "婚纱/写真工作室站：客片画廊、套餐价格、档期预约。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#26221f",
-        "accent": "#a16207",
-        "soft": "#fef9c3"
-      },
-      "layout": "grid",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "客片",
-        "套餐",
-        "预约档期"
-      ],
-      "features": [
-        "客片画廊",
-        "套餐表",
-        "预约表单"
-      ],
-      "tags": [
-        "摄影",
-        "婚纱",
-        "写真"
-      ],
-      "version": "1.8.2",
-      "updatedAt": "2026-12-14"
-    },
-    {
-      "slug": "personal-me",
-      "brand": "林小满",
-      "title": "个人主页模板",
-      "category": "personal",
-      "tier": "free",
-      "tagline": "你好，我是林小满",
-      "description": "温暖个人主页：自我介绍、文章、相册、联系方式，适合博主与自由职业者。",
-      "palette": {
-        "bg": "#fffbf5",
-        "ink": "#3f2d20",
-        "accent": "#d97706",
-        "soft": "#fdeeda"
-      },
-      "layout": "minimal",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "文章",
-        "关于我"
-      ],
-      "features": [
-        "自我介绍",
-        "文章列表",
-        "社交链接"
-      ],
-      "tags": [
-        "个人",
-        "主页",
-        "博主"
-      ],
-      "version": "1.1.1",
-      "updatedAt": "2026-12-08"
-    },
-    {
-      "slug": "resume-pro",
-      "brand": "ResumePro",
-      "title": "在线简历模板",
-      "category": "resume",
-      "tier": "vip",
-      "tagline": "让经历自己说话",
-      "description": "侧栏头像 + 经历时间线 + 技能条，求职者在线简历利器，可打印。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#172554",
-        "accent": "#1e40af",
-        "soft": "#dbeafe"
-      },
-      "layout": "sidebar",
-      "font": "sans",
-      "pages": [
-        "简历页"
-      ],
-      "features": [
-        "经历时间线",
-        "技能条",
-        "项目经历",
-        "打印友好"
-      ],
-      "tags": [
-        "简历",
-        "求职",
-        "CV"
-      ],
-      "version": "2.1.0",
-      "updatedAt": "2026-12-16"
-    },
-    {
-      "slug": "estatehub",
-      "brand": "EstateHub",
-      "title": "房产中介站",
-      "category": "real-estate",
-      "tier": "vip",
-      "tagline": "找到你的家",
-      "description": "房源卡片、筛选条、经纪人列表，适合房产中介与楼盘推广。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#1a2e1f",
-        "accent": "#15803d",
-        "soft": "#dcfce7"
-      },
-      "layout": "grid",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "房源列表",
-        "房源详情",
-        "经纪人"
-      ],
-      "features": [
-        "房源卡片",
-        "筛选条",
-        "价格标签",
-        "经纪人列表"
-      ],
-      "tags": [
-        "房产",
-        "中介",
-        "房源"
-      ],
-      "version": "2.4.0",
-      "updatedAt": "2026-12-20"
-    },
-    {
-      "slug": "fitlife",
-      "brand": "FitLife",
-      "title": "健身健康站",
-      "category": "health",
-      "tier": "free",
-      "tagline": "动起来，更健康",
-      "description": "活力橙绿，课程表、教练、会员方案，适合健身房与瑜伽馆。",
-      "palette": {
-        "bg": "#101613",
-        "ink": "#ecfdf5",
-        "accent": "#22c55e",
-        "soft": "#1c2a21"
-      },
-      "layout": "dark",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "课程",
-        "教练",
-        "会员方案"
-      ],
-      "features": [
-        "课程表",
-        "教练卡片",
-        "会员方案",
-        "暗色主题"
-      ],
-      "tags": [
-        "健身",
-        "健康",
-        "瑜伽"
-      ],
-      "version": "1.5.2",
-      "updatedAt": "2026-12-12"
-    },
-    {
-      "slug": "buildco",
-      "brand": "BuildCo",
-      "title": "建筑工程公司",
-      "category": "construction",
-      "tier": "vip",
-      "tagline": "筑就城市天际线",
-      "description": "硬朗工业风，工程案例、资质、业务范围，适合建筑与装修公司。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#1c1917",
-        "accent": "#ea580c",
-        "soft": "#ffedd5"
-      },
-      "layout": "split",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "工程案例",
-        "业务范围",
-        "联系我们"
-      ],
-      "features": [
-        "案例列表",
-        "资质展示",
-        "业务范围",
-        "数据统计"
-      ],
-      "tags": [
-        "建筑",
-        "工程",
-        "装修"
-      ],
-      "version": "1.6.1",
-      "updatedAt": "2026-12-13"
-    },
-    {
-      "slug": "translog",
-      "brand": "TransLog",
-      "title": "物流运输站",
-      "category": "transportation",
-      "tier": "free",
-      "tagline": "使命必达",
-      "description": "运单查询占位、线路报价、网点列表，适合物流与货运公司。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#0f1f3d",
-        "accent": "#f97316",
-        "soft": "#ffedd5"
-      },
-      "layout": "split",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "运单查询",
-        "线路报价",
-        "网点"
-      ],
-      "features": [
-        "查询框",
-        "报价表",
-        "网点列表"
-      ],
-      "tags": [
-        "物流",
-        "货运",
-        "运输"
-      ],
-      "version": "1.2.0",
-      "updatedAt": "2026-12-10"
-    },
-    {
-      "slug": "blogmag",
-      "brand": "BlogMag",
-      "title": "博客杂志站",
-      "category": "blog",
-      "tier": "vip",
-      "hot": true,
-      "tagline": "阅读，是一种生活方式",
-      "description": "杂志式排版：头条大图、文章网格、专栏作者，适合媒体与内容站。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#1a1a1a",
-        "accent": "#b91c1c",
-        "soft": "#f3f4f6"
-      },
-      "layout": "grid",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "文章详情",
-        "专栏",
-        "关于我们"
-      ],
-      "features": [
-        "头条区",
-        "文章网格",
-        "专栏作者",
-        "订阅框"
-      ],
-      "tags": [
-        "博客",
-        "杂志",
-        "媒体"
-      ],
-      "version": "3.1.0",
-      "updatedAt": "2026-12-21"
-    },
-    {
-      "slug": "daily-read",
-      "brand": "每日读物",
-      "title": "极简博客模板",
-      "category": "blog",
-      "tier": "free",
-      "tagline": "每天读一点",
-      "description": "专注阅读的极简博客：文章列表、详情排版、归档，适合个人写作。",
-      "palette": {
-        "bg": "#fdfcf9",
-        "ink": "#292524",
-        "accent": "#57534e",
-        "soft": "#f0ede6"
-      },
-      "layout": "minimal",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "文章详情",
-        "归档"
-      ],
-      "features": [
-        "阅读排版",
-        "文章列表",
-        "归档页"
-      ],
-      "tags": [
-        "博客",
-        "写作",
-        "极简"
-      ],
-      "version": "1.0.2",
-      "updatedAt": "2026-12-06"
-    },
-    {
-      "slug": "nordic-living",
-      "brand": "NORDIC",
-      "title": "北欧风家居品牌站",
-      "category": "corporate",
-      "tier": "free",
-      "hot": true,
-      "tagline": "把北欧的阳光搬回家",
-      "description": "原木与留白的北欧家居站，新品、系列、门店、售后四页齐全，适合家具、灯具、生活用品品牌。",
-      "palette": {
-        "bg": "#f7f5f0",
-        "ink": "#33302a",
-        "accent": "#7d8c6f",
-        "soft": "#e6e2d4"
-      },
-      "layout": "split",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "新品上市",
-        "产品系列",
-        "门店地址",
-        "联系我们"
-      ],
-      "features": [
-        "新品展示",
-        "系列画廊",
-        "门店列表",
-        "售后说明"
-      ],
-      "tags": [
-        "家居",
-        "北欧",
-        "品牌"
-      ],
-      "version": "1.4.0",
-      "updatedAt": "2026-12-24"
-    },
-    {
-      "slug": "fintech-pro",
-      "brand": "FinCore",
-      "title": "金融科技公司站",
-      "category": "business",
-      "tier": "vip",
-      "tagline": "让每一笔钱都更聪明",
-      "description": "深色科技感金融站，产品、解决方案、客户案例、安全合规，适合支付、风控、数据服务公司。",
-      "palette": {
-        "bg": "#0a1128",
-        "ink": "#e8edf7",
-        "accent": "#38bdf8",
-        "soft": "#16224a"
-      },
-      "layout": "dark",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "产品",
-        "解决方案",
-        "客户案例",
-        "联系我们"
-      ],
-      "features": [
-        "暗色主题",
-        "产品矩阵",
-        "案例墙",
-        "数据指标"
-      ],
-      "tags": [
-        "金融",
-        "科技",
-        "B2B"
-      ],
-      "version": "2.0.1",
-      "updatedAt": "2026-12-23"
-    },
-    {
-      "slug": "beauty-shop",
-      "brand": "LUMIÈRE",
-      "title": "美妆个护商城",
-      "category": "ecommerce",
-      "tier": "vip",
-      "hot": true,
-      "tagline": "肌肤的光，自有主张",
-      "description": "柔粉高级感美妆商城，爆款、成分党专区、会员福利，适合护肤、彩妆、个护品牌店。",
-      "palette": {
-        "bg": "#fdf6f4",
-        "ink": "#3d2c2c",
-        "accent": "#c4707e",
-        "soft": "#f6e0dc"
-      },
-      "layout": "grid",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "全部商品",
-        "成分专区",
-        "会员中心",
-        "购物车"
-      ],
-      "features": [
-        "商品网格",
-        "成分说明",
-        "会员福利",
-        "促销横幅"
-      ],
-      "tags": [
-        "美妆",
-        "商城",
-        "护肤"
-      ],
-      "version": "2.6.0",
-      "updatedAt": "2026-12-25"
-    },
-    {
-      "slug": "coffee-house",
-      "brand": "慢咖啡",
-      "title": "咖啡馆品牌站",
-      "category": "restaurant",
-      "tier": "free",
-      "tagline": "慢下来，喝杯好的",
-      "description": "暖棕文艺咖啡馆站，菜单、豆单、门店、加盟，适合咖啡馆、烘焙坊、茶饮店。",
-      "palette": {
-        "bg": "#faf3ea",
-        "ink": "#3b2a1e",
-        "accent": "#9a6b3f",
-        "soft": "#efdfc9"
-      },
-      "layout": "split",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "菜单",
-        "咖啡豆",
-        "门店",
-        "联系我们"
-      ],
-      "features": [
-        "菜单排版",
-        "豆单列表",
-        "门店介绍",
-        "加盟说明"
-      ],
-      "tags": [
-        "咖啡",
-        "餐饮",
-        "文艺"
-      ],
-      "version": "1.2.0",
-      "updatedAt": "2026-12-20"
-    },
-    {
-      "slug": "code-school",
-      "brand": "CodeCamp",
-      "title": "编程培训机构站",
-      "category": "education",
-      "tier": "vip",
-      "tagline": "从零到 offer，只差一个决定",
-      "description": "深色极客风培训站，课程体系、学员就业、试听预约，适合编程、设计、运营培训机构。",
-      "palette": {
-        "bg": "#0d1117",
-        "ink": "#e6edf3",
-        "accent": "#3fb950",
-        "soft": "#1c2430"
-      },
-      "layout": "dark",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "课程体系",
-        "学员故事",
-        "试听预约",
-        "联系我们"
-      ],
-      "features": [
-        "课程体系",
-        "就业数据",
-        "试听表单",
-        "讲师阵容"
-      ],
-      "tags": [
-        "培训",
-        "编程",
-        "招生"
-      ],
-      "version": "1.9.0",
-      "updatedAt": "2026-12-22"
-    },
-    {
-      "slug": "wedding-studio",
-      "brand": "EVER",
-      "title": "婚礼策划工作室",
-      "category": "events",
-      "tier": "vip",
-      "tagline": "把这一天，过成纪念日",
-      "description": "浪漫奶油风婚礼站，案例、套餐、档期查询，适合婚庆策划、婚纱摄影、宴会场地。",
-      "palette": {
-        "bg": "#fdf9f3",
-        "ink": "#4a3a32",
-        "accent": "#c9a07a",
-        "soft": "#f3e6d3"
-      },
-      "layout": "split",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "婚礼案例",
-        "套餐报价",
-        "档期查询",
-        "联系我们"
-      ],
-      "features": [
-        "案例画廊",
-        "套餐报价",
-        "档期表单"
-      ],
-      "tags": [
-        "婚礼",
-        "策划",
-        "浪漫"
-      ],
-      "version": "1.5.0",
-      "updatedAt": "2026-12-19"
-    },
-    {
-      "slug": "mountain-stay",
-      "brand": "云栖山舍",
-      "title": "山间民宿官网",
-      "category": "hotel",
-      "tier": "free",
-      "tagline": "住进云里，醒在山间",
-      "description": "青绿山野风民宿站，房型、周边玩法、预订，适合民宿、度假村、露营地。",
-      "palette": {
-        "bg": "#f4f8f3",
-        "ink": "#24382a",
-        "accent": "#4a7c59",
-        "soft": "#dde9dc"
-      },
-      "layout": "split",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "房型",
-        "周边玩法",
-        "预订"
-      ],
-      "features": [
-        "房型列表",
-        "玩法攻略",
-        "预订表单"
-      ],
-      "tags": [
-        "民宿",
-        "山野",
-        "度假"
-      ],
-      "version": "1.1.0",
-      "updatedAt": "2026-12-18"
-    },
-    {
-      "slug": "city-tour",
-      "brand": "Wander",
-      "title": "城市漫游旅行站",
-      "category": "travel",
-      "tier": "free",
-      "tagline": "用脚步丈量一座城",
-      "description": "明快城市旅行站，路线、攻略、跟团预订，适合本地游、研学、城市探索产品。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#1f2a37",
-        "accent": "#f59e0b",
-        "soft": "#fef3c7"
-      },
-      "layout": "grid",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "精选路线",
-        "旅行攻略",
-        "预订"
-      ],
-      "features": [
-        "路线卡片",
-        "攻略列表",
-        "预订表单"
-      ],
-      "tags": [
-        "旅行",
-        "城市",
-        "攻略"
-      ],
-      "version": "1.3.0",
-      "updatedAt": "2026-12-17"
-    },
-    {
-      "slug": "pet-care",
-      "brand": "毛孩之家",
-      "title": "宠物服务站",
-      "category": "health",
-      "tier": "vip",
-      "tagline": "毛孩子，也要被宠爱",
-      "description": "奶油萌系宠物站，洗护、寄养、医疗、用品商城，适合宠物店、宠物医院。",
-      "palette": {
-        "bg": "#fff9f0",
-        "ink": "#4a3520",
-        "accent": "#f08c3c",
-        "soft": "#ffe8cf"
-      },
-      "layout": "grid",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "洗护美容",
-        "寄养服务",
-        "在线预约"
-      ],
-      "features": [
-        "服务卡片",
-        "价格表",
-        "预约表单"
-      ],
-      "tags": [
-        "宠物",
-        "洗护",
-        "寄养"
-      ],
-      "version": "1.6.0",
-      "updatedAt": "2026-12-21"
-    },
-    {
-      "slug": "law-firm",
-      "brand": "衡平律师",
-      "title": "律师事务所官网",
-      "category": "business",
-      "tier": "free",
-      "tagline": "专业，守护每一份权益",
-      "description": "沉稳藏青律所站，业务领域、律师团队、案例、咨询预约，适合律所与法律咨询机构。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#1a2332",
-        "accent": "#8c6d3f",
-        "soft": "#ece5d8"
-      },
-      "layout": "split",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "业务领域",
-        "律师团队",
-        "咨询预约"
-      ],
-      "features": [
-        "业务列表",
-        "团队卡片",
-        "预约表单"
-      ],
-      "tags": [
-        "律所",
-        "法律",
-        "咨询"
-      ],
-      "version": "1.4.2",
-      "updatedAt": "2026-12-16"
-    },
-    {
-      "slug": "saas-dashboard",
-      "brand": "Metricly",
-      "title": "SaaS 数据看板",
-      "category": "admin",
-      "tier": "vip",
-      "hot": true,
-      "tagline": "增长，全在掌握",
-      "description": "指标卡、趋势图、漏斗、用户分群的完整数据产品后台，适合 SaaS 与增长团队。",
-      "palette": {
-        "bg": "#0b0f1a",
-        "ink": "#e5e9f5",
-        "accent": "#6366f1",
-        "soft": "#1b2138"
-      },
-      "layout": "sidebar",
-      "font": "sans",
-      "pages": [
-        "数据概览",
-        "增长漏斗",
-        "用户分群",
-        "报表中心",
-        "设置"
-      ],
-      "features": [
-        "指标卡片",
-        "趋势图表",
-        "漏斗分析",
-        "数据表格"
-      ],
-      "tags": [
-        "后台",
-        "数据",
-        "增长"
-      ],
-      "version": "3.3.0",
-      "updatedAt": "2026-12-25"
-    },
-    {
-      "slug": "fashion-lookbook",
-      "brand": "ATELIER NOIR",
-      "title": "时尚品牌 Lookbook",
-      "category": "portfolio",
-      "tier": "vip",
-      "tagline": "穿上态度",
-      "description": "黑白大片式时尚站，季度系列、秀场、门店，适合服装品牌、买手店、设计师品牌。",
-      "palette": {
-        "bg": "#0e0e0e",
-        "ink": "#f4f1ec",
-        "accent": "#c8b28a",
-        "soft": "#242220"
-      },
-      "layout": "grid",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "本季系列",
-        "秀场回顾",
-        "门店",
-        "联系我们"
-      ],
-      "features": [
-        "暗色主题",
-        "系列画廊",
-        "大图排版"
-      ],
-      "tags": [
-        "时尚",
-        "服装",
-        "品牌"
-      ],
-      "version": "2.2.0",
-      "updatedAt": "2026-12-23"
-    },
-    {
-      "slug": "kids-edu",
-      "brand": "彩虹岛",
-      "title": "少儿培训机构站",
-      "category": "education",
-      "tier": "free",
-      "tagline": "让童年，闪闪发光",
-      "description": "明亮活泼的少儿机构站，课程、师资、校区、体验课预约，适合美术、舞蹈、编程少儿培训。",
-      "palette": {
-        "bg": "#fffdf5",
-        "ink": "#3a2e1a",
-        "accent": "#f97316",
-        "soft": "#ffedd5"
-      },
-      "layout": "grid",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "课程介绍",
-        "师资团队",
-        "体验课预约"
-      ],
-      "features": [
-        "课程卡片",
-        "师资列表",
-        "预约表单"
-      ],
-      "tags": [
-        "少儿",
-        "培训",
-        "美术"
-      ],
-      "version": "1.2.1",
-      "updatedAt": "2026-12-15"
-    },
-    {
-      "slug": "auto-service",
-      "brand": "驰骋汽修",
-      "title": "汽车服务连锁站",
-      "category": "transportation",
-      "tier": "vip",
-      "tagline": "爱车的事，交给专业的人",
-      "description": "硬朗深灰汽修站，保养套餐、门店网点、在线预约，适合汽修连锁、洗车美容、轮胎店。",
-      "palette": {
-        "bg": "#14181d",
-        "ink": "#eef1f4",
-        "accent": "#eab308",
-        "soft": "#232a31"
-      },
-      "layout": "dark",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "保养套餐",
-        "门店网点",
-        "在线预约"
-      ],
-      "features": [
-        "套餐报价",
-        "网点列表",
-        "预约表单"
-      ],
-      "tags": [
-        "汽车",
-        "汽修",
-        "保养"
-      ],
-      "version": "1.7.0",
-      "updatedAt": "2026-12-20"
-    },
-    {
-      "slug": "interior-design",
-      "brand": "筑间设计",
-      "title": "室内设计公司站",
-      "category": "construction",
-      "tier": "free",
-      "hot": true,
-      "tagline": "家，是生活的容器",
-      "description": "温润极简的室内设计站，案例、流程、报价估算，适合装修公司、设计工作室。",
-      "palette": {
-        "bg": "#faf8f5",
-        "ink": "#2f2a26",
-        "accent": "#a67c52",
-        "soft": "#ede4d8"
-      },
-      "layout": "split",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "设计案例",
-        "服务流程",
-        "报价咨询",
-        "联系我们"
-      ],
-      "features": [
-        "案例画廊",
-        "流程说明",
-        "咨询表单"
-      ],
-      "tags": [
-        "装修",
-        "设计",
-        "家居"
-      ],
-      "version": "1.8.0",
-      "updatedAt": "2026-12-24"
-    },
-    {
-      "slug": "music-artist",
-      "brand": "ECHO",
-      "title": "音乐人主页",
-      "category": "personal",
-      "tier": "vip",
-      "tagline": "听见，心里的回声",
-      "description": "暗色氛围音乐人站，专辑、巡演、周边，适合独立音乐人、乐队、DJ。",
-      "palette": {
-        "bg": "#100d18",
-        "ink": "#efeaf7",
-        "accent": "#a855f7",
-        "soft": "#241c38"
-      },
-      "layout": "dark",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "专辑",
-        "巡演日程",
-        "联系我们"
-      ],
-      "features": [
-        "暗色主题",
-        "专辑列表",
-        "巡演日程"
-      ],
-      "tags": [
-        "音乐",
-        "乐队",
-        "个人"
-      ],
-      "version": "1.3.0",
-      "updatedAt": "2026-12-19"
-    },
-    {
-      "slug": "news-portal",
-      "brand": "今日观察",
-      "title": "新闻资讯门户",
-      "category": "blog",
-      "tier": "free",
-      "tagline": "第一时间，读懂世界",
-      "description": "报纸式资讯门户，头条、频道、专题、快讯，适合媒体、自媒体、行业资讯站。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#191919",
-        "accent": "#c2410c",
-        "soft": "#f3f0ea"
-      },
-      "layout": "grid",
-      "font": "serif",
-      "pages": [
-        "首页",
-        "要闻",
-        "专题报道",
-        "关于我们"
-      ],
-      "features": [
-        "头条区",
-        "频道列表",
-        "专题页"
-      ],
-      "tags": [
-        "新闻",
-        "媒体",
-        "资讯"
-      ],
-      "version": "2.0.0",
-      "updatedAt": "2026-12-22"
-    },
-    {
-      "slug": "clinic-dental",
-      "brand": "皓齿口腔",
-      "title": "口腔诊所官网",
-      "category": "medical",
-      "tier": "free",
-      "tagline": "笑容，从一口好牙开始",
-      "description": "清新薄荷口腔站，项目、医生、价格、预约，适合口腔诊所、牙科连锁。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#123a3a",
-        "accent": "#0d9488",
-        "soft": "#ccfbf1"
-      },
-      "layout": "split",
-      "font": "sans",
-      "pages": [
-        "首页",
-        "诊疗项目",
-        "医生团队",
-        "价格表",
-        "在线预约"
-      ],
-      "features": [
-        "项目列表",
-        "价格表",
-        "预约表单"
-      ],
-      "tags": [
-        "口腔",
-        "牙科",
-        "诊所"
-      ],
-      "version": "1.5.1",
-      "updatedAt": "2026-12-18"
-    },
-    {
-      "slug": "coming-soon-pro",
-      "brand": "ORBIT",
-      "title": "产品发布预热页 Pro",
-      "category": "coming-soon",
-      "tier": "vip",
-      "tagline": "轨道已就绪，静候发射",
-      "description": "太空感预热页，倒计时、功能剧透、候补名单，适合硬件、App、游戏上线预热。",
-      "palette": {
-        "bg": "#070b1a",
-        "ink": "#e6ebff",
-        "accent": "#818cf8",
-        "soft": "#141c3d"
-      },
-      "layout": "center",
-      "font": "sans",
-      "pages": [
-        "预热页",
-        "功能剧透"
-      ],
-      "features": [
-        "倒计时",
-        "候补名单",
-        "功能剧透"
-      ],
-      "tags": [
-        "预热",
-        "发布",
-        "倒计时"
-      ],
-      "version": "1.1.0",
-      "updatedAt": "2026-12-21"
-    },
-    {
-      "slug": "resume-designer",
-      "brand": "苏晴",
-      "title": "设计师在线简历",
-      "category": "resume",
-      "tier": "free",
-      "tagline": "用作品，证明自己",
-      "description": "作品驱动的设计师简历，项目、技能、经历、联系方式，适合 UI/平面/插画设计师求职接单。",
-      "palette": {
-        "bg": "#ffffff",
-        "ink": "#26221f",
-        "accent": "#db2777",
-        "soft": "#fce7f3"
-      },
-      "layout": "sidebar",
-      "font": "sans",
-      "pages": [
-        "简历页",
-        "作品集",
-        "联系我"
-      ],
-      "features": [
-        "项目经历",
-        "技能标签",
-        "打印友好"
-      ],
-      "tags": [
-        "简历",
-        "设计师",
-        "求职"
-      ],
-      "version": "1.2.0",
-      "updatedAt": "2026-12-17"
-    }
-  ]
+ "total": 61,
+ "templates": [
+  {
+   "slug": "sb-modern-business",
+   "brand": "现代企业",
+   "title": "企业官网多页模板",
+   "category": "business",
+   "tier": "free",
+   "hot": true,
+   "tagline": "9 页完整企业站",
+   "description": "Start Bootstrap 现代企业模板中文版：首页、关于、博客、作品集、价格、FAQ、联系，Bootstrap 5 响应式，MIT 授权。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#212529",
+    "accent": "#0d6efd",
+    "soft": "#e7f1ff"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "关于我们",
+    "博客列表",
+    "博客详情",
+    "作品集",
+    "作品详情",
+    "价格方案",
+    "常见问题",
+    "联系我们"
+   ],
+   "features": [
+    "9页完整",
+    "Bootstrap 5",
+    "响应式",
+    "MIT授权"
+   ],
+   "tags": [
+    "企业",
+    "官网",
+    "多页"
+   ],
+   "version": "1.0.0",
+   "updatedAt": "2026-12-29",
+   "stack": "html",
+   "demoUrl": "/templatehub/free/modern-business/",
+   "cover": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+   "slug": "sb-agency",
+   "brand": "创意机构",
+   "title": "机构单页模板",
+   "category": "agency",
+   "tier": "free",
+   "hot": true,
+   "tagline": "服务·作品·团队·时间线",
+   "description": "Start Bootstrap 机构模板中文版：服务、作品集、关于时间线、团队、联系表单，Bootstrap 5 单页，MIT 授权。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#212529",
+    "accent": "#ffc800",
+    "soft": "#fff3cd"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "单页首页"
+   ],
+   "features": [
+    "单页",
+    "作品集弹窗",
+    "时间线",
+    "MIT授权"
+   ],
+   "tags": [
+    "机构",
+    "创意",
+    "单页"
+   ],
+   "version": "1.0.0",
+   "updatedAt": "2026-12-29",
+   "stack": "html",
+   "demoUrl": "/templatehub/free/agency/",
+   "cover": "https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+   "slug": "sb-resume",
+   "brand": "在线简历",
+   "title": "个人简历单页模板",
+   "category": "resume",
+   "tier": "free",
+   "hot": true,
+   "tagline": "经历·教育·技能·兴趣",
+   "description": "Start Bootstrap 简历模板中文版：左侧导航、经历、教育、技能、兴趣、奖项，Bootstrap 5，MIT 授权。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#343a40",
+    "accent": "#bd5d38",
+    "soft": "#f8e8e0"
+   },
+   "layout": "sidebar",
+   "font": "sans",
+   "pages": [
+    "简历单页"
+   ],
+   "features": [
+    "左侧导航",
+    "技能图标",
+    "MIT授权"
+   ],
+   "tags": [
+    "简历",
+    "个人",
+    "求职"
+   ],
+   "version": "1.0.0",
+   "updatedAt": "2026-12-29",
+   "stack": "html",
+   "demoUrl": "/templatehub/free/resume/",
+   "cover": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+   "slug": "sb-grayscale",
+   "brand": "灰阶主题",
+   "title": "深色单页模板",
+   "category": "one-page",
+   "tier": "free",
+   "hot": true,
+   "tagline": "深色大图·项目展示",
+   "description": "Start Bootstrap 灰阶模板中文版：深色首屏、项目展示、联系订阅，Bootstrap 5 单页，MIT 授权。",
+   "palette": {
+    "bg": "#000000",
+    "ink": "#ffffff",
+    "accent": "#64a19d",
+    "soft": "#e0f2f1"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "单页首页"
+   ],
+   "features": [
+    "深色主题",
+    "大图首屏",
+    "MIT授权"
+   ],
+   "tags": [
+    "单页",
+    "深色",
+    "展示"
+   ],
+   "version": "1.0.0",
+   "updatedAt": "2026-12-29",
+   "stack": "html",
+   "demoUrl": "/templatehub/free/grayscale/",
+   "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+   "slug": "sb-new-age",
+   "brand": "新时代",
+   "title": "App 落地页模板",
+   "category": "landing-page",
+   "tier": "free",
+   "hot": true,
+   "tagline": "手机样机·功能特性",
+   "description": "Start Bootstrap 新时代模板中文版：App 落地页、手机样机、功能特性、下载区，Bootstrap 5，MIT 授权。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#212529",
+    "accent": "#2937f0",
+    "soft": "#e3e6ff"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "落地页"
+   ],
+   "features": [
+    "App推广",
+    "手机样机",
+    "MIT授权"
+   ],
+   "tags": [
+    "落地页",
+    "App",
+    "推广"
+   ],
+   "version": "1.0.0",
+   "updatedAt": "2026-12-29",
+   "stack": "html",
+   "demoUrl": "/templatehub/free/new-age/",
+   "cover": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+   "slug": "sb-landing-page",
+   "brand": "产品落地页",
+   "title": "产品介绍落地页",
+   "category": "landing-page",
+   "tier": "free",
+   "hot": true,
+   "tagline": "特性·图文展示·行动号召",
+   "description": "Start Bootstrap 落地页模板中文版：首屏邮箱收集、三特性、图文展示、行动号召，Bootstrap 5，MIT 授权。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#212529",
+    "accent": "#0d6efd",
+    "soft": "#e7f1ff"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "落地页"
+   ],
+   "features": [
+    "邮箱收集",
+    "图文展示",
+    "MIT授权"
+   ],
+   "tags": [
+    "落地页",
+    "产品",
+    "营销"
+   ],
+   "version": "1.0.0",
+   "updatedAt": "2026-12-29",
+   "stack": "html",
+   "demoUrl": "/templatehub/free/landing-page/",
+   "cover": "https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+   "slug": "qinghe-milk",
+   "brand": "青禾牧场",
+   "title": "鲜牛奶品牌官网模板",
+   "category": "restaurant",
+   "tier": "vip",
+   "hot": true,
+   "tagline": "牧场在身边，牛奶当然鲜",
+   "description": "鲜牛奶品牌6页模板：大图首页、明星产品、智慧牧场数据、品牌故事、走进牧场、新闻与产品详情，含数字滚动。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#173a2e",
+    "accent": "#0b6b4f",
+    "soft": "#e9f6ef"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "品牌故事",
+    "走进牧场",
+    "新闻中心",
+    "新闻详情",
+    "产品展示"
+   ],
+   "features": [
+    "6页完整",
+    "智慧牧场数据",
+    "产品卡片",
+    "一杯牛奶诞生"
+   ],
+   "tags": [
+    "牛奶",
+    "乳业",
+    "牧场",
+    "食品"
+   ],
+   "version": "1.0.0",
+   "updatedAt": "2026-12-29"
+  },
+  {
+   "slug": "qingye-creative",
+   "brand": "晴野创意",
+   "title": "数字营销创意机构",
+   "category": "agency",
+   "tier": "vip",
+   "hot": true,
+   "tagline": "让它被点开",
+   "description": "数字营销机构 28 页模板：扇形卡片首页、3 案例、3 目标页、6 服务页、机构/流程/工作室、4 指南、规划器与表单，含轮播、漏斗、裁切与简报交互。",
+   "palette": {
+    "bg": "#fff7e8",
+    "ink": "#173f3a",
+    "accent": "#ff6b4a",
+    "soft": "#ffe9b8"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "案例索引",
+    "泡泡岛汽水",
+    "夜绽花园",
+    "折光灯具",
+    "发布新品",
+    "卖票",
+    "预约到店",
+    "服务",
+    "品牌策略",
+    "社媒投放",
+    "产品摄影",
+    "广告文案",
+    "落地页",
+    "效果测量",
+    "关于我们",
+    "合作流程",
+    "工作室",
+    "写简报",
+    "寄样品",
+    "审广告",
+    "查落地页",
+    "项目规划",
+    "开始项目",
+    "联系我们",
+    "隐私政策",
+    "服务条款",
+    "404"
+   ],
+   "features": [
+    "28页完整",
+    "扇形卡片轮播",
+    "下拉导航",
+    "漏斗测量",
+    "广告裁切",
+    "简报生成",
+    "深色模式"
+   ],
+   "tags": [
+    "机构",
+    "营销",
+    "广告",
+    "创意"
+   ],
+   "version": "2.0.0",
+   "updatedAt": "2026-12-28"
+  },
+  {
+   "slug": "nova-home",
+   "brand": "NOVA",
+   "title": "现代极简家居官网模板",
+   "category": "corporate",
+   "tier": "vip",
+   "hot": true,
+   "tagline": "让空间回归生活本真",
+   "description": "家居装饰 / 企业官网 / 品牌展示。米白底色配衬线大标题，产品系列、设计案例、关于我们、联系我们五页齐全，适合家居、软装、生活方式品牌。",
+   "palette": {
+    "bg": "#faf7f2",
+    "ink": "#292524",
+    "accent": "#8a6d4b",
+    "soft": "#ece3d4"
+   },
+   "layout": "split",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "产品系列",
+    "设计案例",
+    "关于我们",
+    "联系我们"
+   ],
+   "features": [
+    "响应式布局",
+    "产品系列展示",
+    "案例画廊",
+    "预约咨询表单",
+    "数据统计区块"
+   ],
+   "tags": [
+    "家居",
+    "企业官网",
+    "品牌展示",
+    "极简"
+   ],
+   "version": "2.4.1",
+   "updatedAt": "2026-12-20"
+  },
+  {
+   "slug": "apex-consult",
+   "brand": "APEX",
+   "title": "商务咨询公司官网",
+   "category": "business",
+   "tier": "vip",
+   "hot": true,
+   "tagline": "为增长而生的战略伙伴",
+   "description": "深蓝商务风，服务、案例、团队、洞察四栏齐备，适合咨询、律所、财税等专业服务机构。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#0f2440",
+    "accent": "#1d4ed8",
+    "soft": "#e3ecfb"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "服务",
+    "案例",
+    "团队",
+    "联系我们"
+   ],
+   "features": [
+    "响应式布局",
+    "服务卡片",
+    "案例列表",
+    "团队成员",
+    "咨询表单"
+   ],
+   "tags": [
+    "咨询",
+    "商务",
+    "企业服务"
+   ],
+   "version": "1.8.0",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "slug": "launchpad",
+   "brand": "LaunchPad",
+   "title": "初创公司商务站",
+   "category": "business",
+   "tier": "free",
+   "tagline": "把想法，发射出去",
+   "description": "明快渐变风初创站，产品亮点、定价、FAQ 一页讲清，适合新产品冷启动。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#1e1b4b",
+    "accent": "#7c3aed",
+    "soft": "#ede9fe"
+   },
+   "layout": "center",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "功能",
+    "定价",
+    "常见问题"
+   ],
+   "features": [
+    "响应式布局",
+    "定价表",
+    "FAQ 折叠",
+    "邮件订阅"
+   ],
+   "tags": [
+    "初创",
+    "SaaS",
+    "产品"
+   ],
+   "version": "1.2.0",
+   "updatedAt": "2026-12-15"
+  },
+  {
+   "slug": "folio-studio",
+   "brand": "FOLIO",
+   "title": "摄影师暗黑作品集",
+   "category": "portfolio",
+   "tier": "vip",
+   "hot": true,
+   "tagline": "用光影说话",
+   "description": "全屏暗色画廊，作品网格 + 大图详情，适合摄影师、视觉艺术家。",
+   "palette": {
+    "bg": "#101010",
+    "ink": "#f5f5f4",
+    "accent": "#d4a24e",
+    "soft": "#262626"
+   },
+   "layout": "grid",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "作品",
+    "关于",
+    "预约拍摄"
+   ],
+   "features": [
+    "暗色主题",
+    "作品画廊",
+    "分类筛选",
+    "预约表单"
+   ],
+   "tags": [
+    "摄影",
+    "作品集",
+    "暗色"
+   ],
+   "version": "3.0.2",
+   "updatedAt": "2026-12-21"
+  },
+  {
+   "slug": "atelier-works",
+   "brand": "Atelier",
+   "title": "设计师作品集",
+   "category": "portfolio",
+   "tier": "free",
+   "tagline": "少即是多",
+   "description": "留白充足的极简作品集，项目列表与详情页，适合 UI/平面设计师接私活展示。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#171717",
+    "accent": "#171717",
+    "soft": "#f0f0ee"
+   },
+   "layout": "minimal",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "项目",
+    "关于我",
+    "联系"
+   ],
+   "features": [
+    "极简排版",
+    "项目列表",
+    "技能标签",
+    "联系表单"
+   ],
+   "tags": [
+    "设计师",
+    "作品集",
+    "极简"
+   ],
+   "version": "1.5.0",
+   "updatedAt": "2026-12-12"
+  },
+  {
+   "slug": "dashpro",
+   "brand": "DashPro",
+   "title": "数据管理后台",
+   "category": "admin",
+   "tier": "vip",
+   "hot": true,
+   "tagline": "数据，一目了然",
+   "description": "侧边栏 + 数据卡片 + 图表区 + 表格的完整后台骨架，适合 SaaS 管理端、数据平台。",
+   "palette": {
+    "bg": "#f6f7fb",
+    "ink": "#141a2e",
+    "accent": "#4f46e5",
+    "soft": "#e0e7ff"
+   },
+   "layout": "sidebar",
+   "font": "sans",
+   "pages": [
+    "概览",
+    "数据报表",
+    "用户管理",
+    "设置"
+   ],
+   "features": [
+    "侧边导航",
+    "数据卡片",
+    "图表占位",
+    "数据表格",
+    "深色侧栏"
+   ],
+   "tags": [
+    "后台",
+    "数据",
+    "SaaS"
+   ],
+   "version": "4.1.0",
+   "updatedAt": "2026-12-22"
+  },
+  {
+   "slug": "adminlite",
+   "brand": "AdminLite",
+   "title": "轻量后台框架",
+   "category": "admin",
+   "tier": "free",
+   "tagline": "小而快的后台骨架",
+   "description": "单文件轻量后台，菜单、列表、表单页齐全，适合内部工具快速起步。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#1f2937",
+    "accent": "#0f766e",
+    "soft": "#ccfbf1"
+   },
+   "layout": "sidebar",
+   "font": "sans",
+   "pages": [
+    "工作台",
+    "列表页",
+    "表单页",
+    "设置"
+   ],
+   "features": [
+    "侧边导航",
+    "列表页",
+    "表单页",
+    "面包屑"
+   ],
+   "tags": [
+    "后台",
+    "框架",
+    "工具"
+   ],
+   "version": "1.9.3",
+   "updatedAt": "2026-12-10"
+  },
+  {
+   "slug": "eduspark",
+   "brand": "EduSpark",
+   "title": "在线教育平台",
+   "category": "education",
+   "tier": "vip",
+   "tagline": "点燃每一次学习",
+   "description": "课程卡片、讲师介绍、学习路径，适合网课、培训机构招生站。",
+   "palette": {
+    "bg": "#fffdf7",
+    "ink": "#3b2f13",
+    "accent": "#f59e0b",
+    "soft": "#fef3c7"
+   },
+   "layout": "grid",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "课程",
+    "讲师",
+    "关于我们"
+   ],
+   "features": [
+    "课程卡片",
+    "讲师列表",
+    "试听预约",
+    "价格方案"
+   ],
+   "tags": [
+    "教育",
+    "网课",
+    "培训"
+   ],
+   "version": "2.1.0",
+   "updatedAt": "2026-12-17"
+  },
+  {
+   "slug": "campus",
+   "brand": "Campus",
+   "title": "校园课程站",
+   "category": "education",
+   "tier": "free",
+   "tagline": "青春的课堂",
+   "description": "清新校园风，社团、课程、活动公告，适合学校与社团主页。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#14532d",
+    "accent": "#16a34a",
+    "soft": "#dcfce7"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "课程",
+    "社团活动",
+    "通知公告"
+   ],
+   "features": [
+    "公告列表",
+    "活动卡片",
+    "课程表占位"
+   ],
+   "tags": [
+    "校园",
+    "学校",
+    "社团"
+   ],
+   "version": "1.1.0",
+   "updatedAt": "2026-12-08"
+  },
+  {
+   "slug": "shopwave",
+   "brand": "ShopWave",
+   "title": "电商商城模板",
+   "category": "ecommerce",
+   "tier": "vip",
+   "hot": true,
+   "tagline": "好物，浪潮来袭",
+   "description": "商品网格、分类导航、促销横幅、购物车抽屉占位，适合品牌商城与集合店。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#18181b",
+    "accent": "#e11d48",
+    "soft": "#ffe4e6"
+   },
+   "layout": "grid",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "全部商品",
+    "商品详情",
+    "购物车"
+   ],
+   "features": [
+    "商品网格",
+    "分类筛选",
+    "促销区",
+    "购物车占位",
+    "价格标签"
+   ],
+   "tags": [
+    "电商",
+    "商城",
+    "购物"
+   ],
+   "version": "3.2.0",
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "slug": "minimart",
+   "brand": "MiniMart",
+   "title": "小型网店模板",
+   "category": "ecommerce",
+   "tier": "free",
+   "tagline": "小店也有大生意",
+   "description": "轻量小店：商品列表 + 下单说明，适合手作、农产品、个人小店。",
+   "palette": {
+    "bg": "#fffaf3",
+    "ink": "#431407",
+    "accent": "#ea580c",
+    "soft": "#ffedd5"
+   },
+   "layout": "grid",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "商品",
+    "关于小店"
+   ],
+   "features": [
+    "商品列表",
+    "下单说明",
+    "店主介绍"
+   ],
+   "tags": [
+    "小店",
+    "手作",
+    "电商"
+   ],
+   "version": "1.3.1",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "slug": "savor",
+   "brand": "SAVOR",
+   "title": "高端餐厅官网",
+   "category": "restaurant",
+   "tier": "vip",
+   "tagline": "味觉的仪式感",
+   "description": "暗色衬线高级感，菜单、主厨、预订三页，适合西餐、法餐、精品餐厅。",
+   "palette": {
+    "bg": "#171310",
+    "ink": "#f5efe6",
+    "accent": "#c19a5b",
+    "soft": "#2b2119"
+   },
+   "layout": "center",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "菜单",
+    "主厨",
+    "预订"
+   ],
+   "features": [
+    "暗色主题",
+    "菜单排版",
+    "在线预订表单",
+    "主厨介绍"
+   ],
+   "tags": [
+    "餐厅",
+    "西餐",
+    "高端"
+   ],
+   "version": "2.0.0",
+   "updatedAt": "2026-12-19"
+  },
+  {
+   "slug": "noodlebar",
+   "brand": "小馆面屋",
+   "title": "餐饮小馆单页站",
+   "category": "restaurant",
+   "tier": "free",
+   "tagline": "一碗面的功夫",
+   "description": "暖色烟火气单页：招牌菜、菜单、地址营业时间，适合面馆、小吃店。",
+   "palette": {
+    "bg": "#fff8ec",
+    "ink": "#451a03",
+    "accent": "#b45309",
+    "soft": "#fde8c8"
+   },
+   "layout": "center",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "菜单",
+    "到店指南"
+   ],
+   "features": [
+    "招牌菜展示",
+    "菜单列表",
+    "营业时间"
+   ],
+   "tags": [
+    "餐饮",
+    "面馆",
+    "小吃"
+   ],
+   "version": "1.0.4",
+   "updatedAt": "2026-12-07"
+  },
+  {
+   "slug": "medcare",
+   "brand": "MedCare",
+   "title": "医疗诊所官网",
+   "category": "medical",
+   "tier": "vip",
+   "tagline": "专业，值得托付",
+   "description": "清爽医疗蓝，科室、医生、在线预约，适合诊所、口腔、医美机构。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#0c2d48",
+    "accent": "#0284c7",
+    "soft": "#e0f2fe"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "科室",
+    "医生团队",
+    "在线预约"
+   ],
+   "features": [
+    "科室列表",
+    "医生卡片",
+    "预约表单",
+    "就诊指南"
+   ],
+   "tags": [
+    "医疗",
+    "诊所",
+    "预约"
+   ],
+   "version": "2.3.0",
+   "updatedAt": "2026-12-16"
+  },
+  {
+   "slug": "clinic-plus",
+   "brand": "Clinic+",
+   "title": "社区诊所模板",
+   "category": "medical",
+   "tier": "free",
+   "tagline": "家门口的健康守门人",
+   "description": "亲和绿色系，服务项目与排班表，适合社区诊所、药房。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#052e16",
+    "accent": "#059669",
+    "soft": "#d1fae5"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "服务项目",
+    "医生排班"
+   ],
+   "features": [
+    "服务列表",
+    "排班表",
+    "联系方式"
+   ],
+   "tags": [
+    "诊所",
+    "社区",
+    "健康"
+   ],
+   "version": "1.2.2",
+   "updatedAt": "2026-12-06"
+  },
+  {
+   "slug": "soonify",
+   "brand": "Soonify",
+   "title": "即将上线倒计时页",
+   "category": "coming-soon",
+   "tier": "free",
+   "tagline": "好事，正在发生",
+   "description": "倒计时 + 邮箱收集的预热页，新产品上线前先攒一波关注。",
+   "palette": {
+    "bg": "#0b1020",
+    "ink": "#eef2ff",
+    "accent": "#818cf8",
+    "soft": "#1e2440"
+   },
+   "layout": "center",
+   "font": "sans",
+   "pages": [
+    "预热页"
+   ],
+   "features": [
+    "倒计时",
+    "邮箱订阅",
+    "社交链接"
+   ],
+   "tags": [
+    "预热",
+    "倒计时",
+    "上线"
+   ],
+   "version": "1.0.0",
+   "updatedAt": "2026-12-05"
+  },
+  {
+   "slug": "onepage-pro",
+   "brand": "OnePage",
+   "title": "单页产品站",
+   "category": "one-page",
+   "tier": "vip",
+   "tagline": "一页，讲清一个产品",
+   "description": "锚点导航的长单页：亮点、参数、评价、购买区，适合硬件与单品推广。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#111827",
+    "accent": "#2563eb",
+    "soft": "#dbeafe"
+   },
+   "layout": "center",
+   "font": "sans",
+   "pages": [
+    "产品页"
+   ],
+   "features": [
+    "锚点导航",
+    "参数表",
+    "用户评价",
+    "购买区"
+   ],
+   "tags": [
+    "单页",
+    "产品",
+    "推广"
+   ],
+   "version": "1.6.0",
+   "updatedAt": "2026-12-14"
+  },
+  {
+   "slug": "pulse-landing",
+   "brand": "Pulse",
+   "title": "SaaS 落地页",
+   "category": "landing-page",
+   "tier": "vip",
+   "hot": true,
+   "tagline": "让团队的心跳同频",
+   "description": "高转化落地页结构：主张、功能、客户 Logo 墙、定价、CTA，适合 SaaS 投放。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#171321",
+    "accent": "#9333ea",
+    "soft": "#f3e8ff"
+   },
+   "layout": "center",
+   "font": "sans",
+   "pages": [
+    "落地页",
+    "定价",
+    "客户案例"
+   ],
+   "features": [
+    "转化结构",
+    "定价表",
+    "客户墙",
+    "注册表单"
+   ],
+   "tags": [
+    "落地页",
+    "SaaS",
+    "转化"
+   ],
+   "version": "2.5.1",
+   "updatedAt": "2026-12-24"
+  },
+  {
+   "slug": "appdrop",
+   "brand": "AppDrop",
+   "title": "App 下载落地页",
+   "category": "landing-page",
+   "tier": "free",
+   "tagline": "口袋里的新朋友",
+   "description": "手机框展示 + 双平台下载按钮，适合 App 推广页。",
+   "palette": {
+    "bg": "#f0fdfa",
+    "ink": "#042f2e",
+    "accent": "#0d9488",
+    "soft": "#ccfbf1"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "下载页",
+    "功能介绍"
+   ],
+   "features": [
+    "手机框展示",
+    "下载按钮",
+    "功能列表"
+   ],
+   "tags": [
+    "App",
+    "下载",
+    "推广"
+   ],
+   "version": "1.4.0",
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "slug": "corpvista",
+   "brand": "CorpVista",
+   "title": "集团企业官网",
+   "category": "corporate",
+   "tier": "free",
+   "tagline": "远见，成就格局",
+   "description": "稳重大气的集团官网：业务板块、新闻中心、投资者关系占位。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#1c2733",
+    "accent": "#0e7490",
+    "soft": "#e0f2f7"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "业务板块",
+    "新闻中心",
+    "关于集团"
+   ],
+   "features": [
+    "业务板块",
+    "新闻列表",
+    "集团介绍"
+   ],
+   "tags": [
+    "集团",
+    "企业",
+    "官网"
+   ],
+   "version": "1.7.0",
+   "updatedAt": "2026-12-13"
+  },
+  {
+   "slug": "agencyx",
+   "brand": "AGENCY X",
+   "title": "创意代理机构",
+   "category": "agency",
+   "tier": "vip",
+   "tagline": "我们制造注意力",
+   "description": "大胆排版的广告/设计机构站，案例墙与服务清单，气场拉满。",
+   "palette": {
+    "bg": "#0a0a0a",
+    "ink": "#fafafa",
+    "accent": "#facc15",
+    "soft": "#1f1f1f"
+   },
+   "layout": "dark",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "案例",
+    "服务",
+    "加入我们"
+   ],
+   "features": [
+    "暗色主题",
+    "案例墙",
+    "大字排版",
+    "招聘页"
+   ],
+   "tags": [
+    "机构",
+    "广告",
+    "创意"
+   ],
+   "version": "2.2.0",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "slug": "travelgo",
+   "brand": "TravelGo",
+   "title": "旅行预订站",
+   "category": "travel",
+   "tier": "vip",
+   "tagline": "世界那么大，去看看",
+   "description": "目的地卡片、线路详情、预订表单，适合旅行社与定制游。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#082f2e",
+    "accent": "#0891b2",
+    "soft": "#cffafe"
+   },
+   "layout": "grid",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "目的地",
+    "线路详情",
+    "预订"
+   ],
+   "features": [
+    "目的地卡片",
+    "线路列表",
+    "预订表单",
+    "价格标签"
+   ],
+   "tags": [
+    "旅游",
+    "旅行社",
+    "预订"
+   ],
+   "version": "2.0.3",
+   "updatedAt": "2026-12-17"
+  },
+  {
+   "slug": "stayinn",
+   "brand": "STAY INN",
+   "title": "精品酒店官网",
+   "category": "hotel",
+   "tier": "vip",
+   "tagline": "住进风景里",
+   "description": "衬线优雅风，房型、设施、预订入口，适合精品酒店与民宿。",
+   "palette": {
+    "bg": "#fbf8f3",
+    "ink": "#2e2620",
+    "accent": "#97795a",
+    "soft": "#efe6da"
+   },
+   "layout": "split",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "房型",
+    "设施服务",
+    "预订"
+   ],
+   "features": [
+    "房型列表",
+    "设施介绍",
+    "预订表单",
+    "画廊"
+   ],
+   "tags": [
+    "酒店",
+    "民宿",
+    "预订"
+   ],
+   "version": "1.9.0",
+   "updatedAt": "2026-12-15"
+  },
+  {
+   "slug": "eventia",
+   "brand": "Eventia",
+   "title": "会议活动站",
+   "category": "events",
+   "tier": "free",
+   "tagline": "一场值得赴约的相聚",
+   "description": "议程、嘉宾、报名表，适合峰会、沙龙、发布会活动页。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#2a0a2e",
+    "accent": "#c026d3",
+    "soft": "#fae8ff"
+   },
+   "layout": "center",
+   "font": "sans",
+   "pages": [
+    "活动首页",
+    "议程",
+    "嘉宾",
+    "报名"
+   ],
+   "features": [
+    "议程表",
+    "嘉宾卡片",
+    "报名表单",
+    "倒计时"
+   ],
+   "tags": [
+    "活动",
+    "会议",
+    "报名"
+   ],
+   "version": "1.3.0",
+   "updatedAt": "2026-12-09"
+  },
+  {
+   "slug": "lenscraft",
+   "brand": "LensCraft",
+   "title": "摄影工作室",
+   "category": "photography",
+   "tier": "vip",
+   "tagline": "定格每一个瞬间",
+   "description": "婚纱/写真工作室站：客片画廊、套餐价格、档期预约。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#26221f",
+    "accent": "#a16207",
+    "soft": "#fef9c3"
+   },
+   "layout": "grid",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "客片",
+    "套餐",
+    "预约档期"
+   ],
+   "features": [
+    "客片画廊",
+    "套餐表",
+    "预约表单"
+   ],
+   "tags": [
+    "摄影",
+    "婚纱",
+    "写真"
+   ],
+   "version": "1.8.2",
+   "updatedAt": "2026-12-14"
+  },
+  {
+   "slug": "personal-me",
+   "brand": "林小满",
+   "title": "个人主页模板",
+   "category": "personal",
+   "tier": "free",
+   "tagline": "你好，我是林小满",
+   "description": "温暖个人主页：自我介绍、文章、相册、联系方式，适合博主与自由职业者。",
+   "palette": {
+    "bg": "#fffbf5",
+    "ink": "#3f2d20",
+    "accent": "#d97706",
+    "soft": "#fdeeda"
+   },
+   "layout": "minimal",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "文章",
+    "关于我"
+   ],
+   "features": [
+    "自我介绍",
+    "文章列表",
+    "社交链接"
+   ],
+   "tags": [
+    "个人",
+    "主页",
+    "博主"
+   ],
+   "version": "1.1.1",
+   "updatedAt": "2026-12-08"
+  },
+  {
+   "slug": "resume-pro",
+   "brand": "ResumePro",
+   "title": "在线简历模板",
+   "category": "resume",
+   "tier": "vip",
+   "tagline": "让经历自己说话",
+   "description": "侧栏头像 + 经历时间线 + 技能条，求职者在线简历利器，可打印。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#172554",
+    "accent": "#1e40af",
+    "soft": "#dbeafe"
+   },
+   "layout": "sidebar",
+   "font": "sans",
+   "pages": [
+    "简历页"
+   ],
+   "features": [
+    "经历时间线",
+    "技能条",
+    "项目经历",
+    "打印友好"
+   ],
+   "tags": [
+    "简历",
+    "求职",
+    "CV"
+   ],
+   "version": "2.1.0",
+   "updatedAt": "2026-12-16"
+  },
+  {
+   "slug": "estatehub",
+   "brand": "EstateHub",
+   "title": "房产中介站",
+   "category": "real-estate",
+   "tier": "vip",
+   "tagline": "找到你的家",
+   "description": "房源卡片、筛选条、经纪人列表，适合房产中介与楼盘推广。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#1a2e1f",
+    "accent": "#15803d",
+    "soft": "#dcfce7"
+   },
+   "layout": "grid",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "房源列表",
+    "房源详情",
+    "经纪人"
+   ],
+   "features": [
+    "房源卡片",
+    "筛选条",
+    "价格标签",
+    "经纪人列表"
+   ],
+   "tags": [
+    "房产",
+    "中介",
+    "房源"
+   ],
+   "version": "2.4.0",
+   "updatedAt": "2026-12-20"
+  },
+  {
+   "slug": "fitlife",
+   "brand": "FitLife",
+   "title": "健身健康站",
+   "category": "health",
+   "tier": "free",
+   "tagline": "动起来，更健康",
+   "description": "活力橙绿，课程表、教练、会员方案，适合健身房与瑜伽馆。",
+   "palette": {
+    "bg": "#101613",
+    "ink": "#ecfdf5",
+    "accent": "#22c55e",
+    "soft": "#1c2a21"
+   },
+   "layout": "dark",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "课程",
+    "教练",
+    "会员方案"
+   ],
+   "features": [
+    "课程表",
+    "教练卡片",
+    "会员方案",
+    "暗色主题"
+   ],
+   "tags": [
+    "健身",
+    "健康",
+    "瑜伽"
+   ],
+   "version": "1.5.2",
+   "updatedAt": "2026-12-12"
+  },
+  {
+   "slug": "buildco",
+   "brand": "BuildCo",
+   "title": "建筑工程公司",
+   "category": "construction",
+   "tier": "vip",
+   "tagline": "筑就城市天际线",
+   "description": "硬朗工业风，工程案例、资质、业务范围，适合建筑与装修公司。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#1c1917",
+    "accent": "#ea580c",
+    "soft": "#ffedd5"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "工程案例",
+    "业务范围",
+    "联系我们"
+   ],
+   "features": [
+    "案例列表",
+    "资质展示",
+    "业务范围",
+    "数据统计"
+   ],
+   "tags": [
+    "建筑",
+    "工程",
+    "装修"
+   ],
+   "version": "1.6.1",
+   "updatedAt": "2026-12-13"
+  },
+  {
+   "slug": "translog",
+   "brand": "TransLog",
+   "title": "物流运输站",
+   "category": "transportation",
+   "tier": "free",
+   "tagline": "使命必达",
+   "description": "运单查询占位、线路报价、网点列表，适合物流与货运公司。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#0f1f3d",
+    "accent": "#f97316",
+    "soft": "#ffedd5"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "运单查询",
+    "线路报价",
+    "网点"
+   ],
+   "features": [
+    "查询框",
+    "报价表",
+    "网点列表"
+   ],
+   "tags": [
+    "物流",
+    "货运",
+    "运输"
+   ],
+   "version": "1.2.0",
+   "updatedAt": "2026-12-10"
+  },
+  {
+   "slug": "blogmag",
+   "brand": "BlogMag",
+   "title": "博客杂志站",
+   "category": "blog",
+   "tier": "vip",
+   "hot": true,
+   "tagline": "阅读，是一种生活方式",
+   "description": "杂志式排版：头条大图、文章网格、专栏作者，适合媒体与内容站。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#1a1a1a",
+    "accent": "#b91c1c",
+    "soft": "#f3f4f6"
+   },
+   "layout": "grid",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "文章详情",
+    "专栏",
+    "关于我们"
+   ],
+   "features": [
+    "头条区",
+    "文章网格",
+    "专栏作者",
+    "订阅框"
+   ],
+   "tags": [
+    "博客",
+    "杂志",
+    "媒体"
+   ],
+   "version": "3.1.0",
+   "updatedAt": "2026-12-21"
+  },
+  {
+   "slug": "daily-read",
+   "brand": "每日读物",
+   "title": "极简博客模板",
+   "category": "blog",
+   "tier": "free",
+   "tagline": "每天读一点",
+   "description": "专注阅读的极简博客：文章列表、详情排版、归档，适合个人写作。",
+   "palette": {
+    "bg": "#fdfcf9",
+    "ink": "#292524",
+    "accent": "#57534e",
+    "soft": "#f0ede6"
+   },
+   "layout": "minimal",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "文章详情",
+    "归档"
+   ],
+   "features": [
+    "阅读排版",
+    "文章列表",
+    "归档页"
+   ],
+   "tags": [
+    "博客",
+    "写作",
+    "极简"
+   ],
+   "version": "1.0.2",
+   "updatedAt": "2026-12-06"
+  },
+  {
+   "slug": "nordic-living",
+   "brand": "NORDIC",
+   "title": "北欧风家居品牌站",
+   "category": "corporate",
+   "tier": "free",
+   "hot": true,
+   "tagline": "把北欧的阳光搬回家",
+   "description": "原木与留白的北欧家居站，新品、系列、门店、售后四页齐全，适合家具、灯具、生活用品品牌。",
+   "palette": {
+    "bg": "#f7f5f0",
+    "ink": "#33302a",
+    "accent": "#7d8c6f",
+    "soft": "#e6e2d4"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "新品上市",
+    "产品系列",
+    "门店地址",
+    "联系我们"
+   ],
+   "features": [
+    "新品展示",
+    "系列画廊",
+    "门店列表",
+    "售后说明"
+   ],
+   "tags": [
+    "家居",
+    "北欧",
+    "品牌"
+   ],
+   "version": "1.4.0",
+   "updatedAt": "2026-12-24"
+  },
+  {
+   "slug": "fintech-pro",
+   "brand": "FinCore",
+   "title": "金融科技公司站",
+   "category": "business",
+   "tier": "vip",
+   "tagline": "让每一笔钱都更聪明",
+   "description": "深色科技感金融站，产品、解决方案、客户案例、安全合规，适合支付、风控、数据服务公司。",
+   "palette": {
+    "bg": "#0a1128",
+    "ink": "#e8edf7",
+    "accent": "#38bdf8",
+    "soft": "#16224a"
+   },
+   "layout": "dark",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "产品",
+    "解决方案",
+    "客户案例",
+    "联系我们"
+   ],
+   "features": [
+    "暗色主题",
+    "产品矩阵",
+    "案例墙",
+    "数据指标"
+   ],
+   "tags": [
+    "金融",
+    "科技",
+    "B2B"
+   ],
+   "version": "2.0.1",
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "slug": "beauty-shop",
+   "brand": "LUMIÈRE",
+   "title": "美妆个护商城",
+   "category": "ecommerce",
+   "tier": "vip",
+   "hot": true,
+   "tagline": "肌肤的光，自有主张",
+   "description": "柔粉高级感美妆商城，爆款、成分党专区、会员福利，适合护肤、彩妆、个护品牌店。",
+   "palette": {
+    "bg": "#fdf6f4",
+    "ink": "#3d2c2c",
+    "accent": "#c4707e",
+    "soft": "#f6e0dc"
+   },
+   "layout": "grid",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "全部商品",
+    "成分专区",
+    "会员中心",
+    "购物车"
+   ],
+   "features": [
+    "商品网格",
+    "成分说明",
+    "会员福利",
+    "促销横幅"
+   ],
+   "tags": [
+    "美妆",
+    "商城",
+    "护肤"
+   ],
+   "version": "2.6.0",
+   "updatedAt": "2026-12-25"
+  },
+  {
+   "slug": "coffee-house",
+   "brand": "慢咖啡",
+   "title": "咖啡馆品牌站",
+   "category": "restaurant",
+   "tier": "free",
+   "tagline": "慢下来，喝杯好的",
+   "description": "暖棕文艺咖啡馆站，菜单、豆单、门店、加盟，适合咖啡馆、烘焙坊、茶饮店。",
+   "palette": {
+    "bg": "#faf3ea",
+    "ink": "#3b2a1e",
+    "accent": "#9a6b3f",
+    "soft": "#efdfc9"
+   },
+   "layout": "split",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "菜单",
+    "咖啡豆",
+    "门店",
+    "联系我们"
+   ],
+   "features": [
+    "菜单排版",
+    "豆单列表",
+    "门店介绍",
+    "加盟说明"
+   ],
+   "tags": [
+    "咖啡",
+    "餐饮",
+    "文艺"
+   ],
+   "version": "1.2.0",
+   "updatedAt": "2026-12-20"
+  },
+  {
+   "slug": "code-school",
+   "brand": "CodeCamp",
+   "title": "编程培训机构站",
+   "category": "education",
+   "tier": "vip",
+   "tagline": "从零到 offer，只差一个决定",
+   "description": "深色极客风培训站，课程体系、学员就业、试听预约，适合编程、设计、运营培训机构。",
+   "palette": {
+    "bg": "#0d1117",
+    "ink": "#e6edf3",
+    "accent": "#3fb950",
+    "soft": "#1c2430"
+   },
+   "layout": "dark",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "课程体系",
+    "学员故事",
+    "试听预约",
+    "联系我们"
+   ],
+   "features": [
+    "课程体系",
+    "就业数据",
+    "试听表单",
+    "讲师阵容"
+   ],
+   "tags": [
+    "培训",
+    "编程",
+    "招生"
+   ],
+   "version": "1.9.0",
+   "updatedAt": "2026-12-22"
+  },
+  {
+   "slug": "wedding-studio",
+   "brand": "EVER",
+   "title": "婚礼策划工作室",
+   "category": "events",
+   "tier": "vip",
+   "tagline": "把这一天，过成纪念日",
+   "description": "浪漫奶油风婚礼站，案例、套餐、档期查询，适合婚庆策划、婚纱摄影、宴会场地。",
+   "palette": {
+    "bg": "#fdf9f3",
+    "ink": "#4a3a32",
+    "accent": "#c9a07a",
+    "soft": "#f3e6d3"
+   },
+   "layout": "split",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "婚礼案例",
+    "套餐报价",
+    "档期查询",
+    "联系我们"
+   ],
+   "features": [
+    "案例画廊",
+    "套餐报价",
+    "档期表单"
+   ],
+   "tags": [
+    "婚礼",
+    "策划",
+    "浪漫"
+   ],
+   "version": "1.5.0",
+   "updatedAt": "2026-12-19"
+  },
+  {
+   "slug": "mountain-stay",
+   "brand": "云栖山舍",
+   "title": "山间民宿官网",
+   "category": "hotel",
+   "tier": "free",
+   "tagline": "住进云里，醒在山间",
+   "description": "青绿山野风民宿站，房型、周边玩法、预订，适合民宿、度假村、露营地。",
+   "palette": {
+    "bg": "#f4f8f3",
+    "ink": "#24382a",
+    "accent": "#4a7c59",
+    "soft": "#dde9dc"
+   },
+   "layout": "split",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "房型",
+    "周边玩法",
+    "预订"
+   ],
+   "features": [
+    "房型列表",
+    "玩法攻略",
+    "预订表单"
+   ],
+   "tags": [
+    "民宿",
+    "山野",
+    "度假"
+   ],
+   "version": "1.1.0",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "slug": "city-tour",
+   "brand": "Wander",
+   "title": "城市漫游旅行站",
+   "category": "travel",
+   "tier": "free",
+   "tagline": "用脚步丈量一座城",
+   "description": "明快城市旅行站，路线、攻略、跟团预订，适合本地游、研学、城市探索产品。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#1f2a37",
+    "accent": "#f59e0b",
+    "soft": "#fef3c7"
+   },
+   "layout": "grid",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "精选路线",
+    "旅行攻略",
+    "预订"
+   ],
+   "features": [
+    "路线卡片",
+    "攻略列表",
+    "预订表单"
+   ],
+   "tags": [
+    "旅行",
+    "城市",
+    "攻略"
+   ],
+   "version": "1.3.0",
+   "updatedAt": "2026-12-17"
+  },
+  {
+   "slug": "pet-care",
+   "brand": "毛孩之家",
+   "title": "宠物服务站",
+   "category": "health",
+   "tier": "vip",
+   "tagline": "毛孩子，也要被宠爱",
+   "description": "奶油萌系宠物站，洗护、寄养、医疗、用品商城，适合宠物店、宠物医院。",
+   "palette": {
+    "bg": "#fff9f0",
+    "ink": "#4a3520",
+    "accent": "#f08c3c",
+    "soft": "#ffe8cf"
+   },
+   "layout": "grid",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "洗护美容",
+    "寄养服务",
+    "在线预约"
+   ],
+   "features": [
+    "服务卡片",
+    "价格表",
+    "预约表单"
+   ],
+   "tags": [
+    "宠物",
+    "洗护",
+    "寄养"
+   ],
+   "version": "1.6.0",
+   "updatedAt": "2026-12-21"
+  },
+  {
+   "slug": "law-firm",
+   "brand": "衡平律师",
+   "title": "律师事务所官网",
+   "category": "business",
+   "tier": "free",
+   "tagline": "专业，守护每一份权益",
+   "description": "沉稳藏青律所站，业务领域、律师团队、案例、咨询预约，适合律所与法律咨询机构。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#1a2332",
+    "accent": "#8c6d3f",
+    "soft": "#ece5d8"
+   },
+   "layout": "split",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "业务领域",
+    "律师团队",
+    "咨询预约"
+   ],
+   "features": [
+    "业务列表",
+    "团队卡片",
+    "预约表单"
+   ],
+   "tags": [
+    "律所",
+    "法律",
+    "咨询"
+   ],
+   "version": "1.4.2",
+   "updatedAt": "2026-12-16"
+  },
+  {
+   "slug": "saas-dashboard",
+   "brand": "Metricly",
+   "title": "SaaS 数据看板",
+   "category": "admin",
+   "tier": "vip",
+   "hot": true,
+   "tagline": "增长，全在掌握",
+   "description": "指标卡、趋势图、漏斗、用户分群的完整数据产品后台，适合 SaaS 与增长团队。",
+   "palette": {
+    "bg": "#0b0f1a",
+    "ink": "#e5e9f5",
+    "accent": "#6366f1",
+    "soft": "#1b2138"
+   },
+   "layout": "sidebar",
+   "font": "sans",
+   "pages": [
+    "数据概览",
+    "增长漏斗",
+    "用户分群",
+    "报表中心",
+    "设置"
+   ],
+   "features": [
+    "指标卡片",
+    "趋势图表",
+    "漏斗分析",
+    "数据表格"
+   ],
+   "tags": [
+    "后台",
+    "数据",
+    "增长"
+   ],
+   "version": "3.3.0",
+   "updatedAt": "2026-12-25"
+  },
+  {
+   "slug": "fashion-lookbook",
+   "brand": "ATELIER NOIR",
+   "title": "时尚品牌 Lookbook",
+   "category": "portfolio",
+   "tier": "vip",
+   "tagline": "穿上态度",
+   "description": "黑白大片式时尚站，季度系列、秀场、门店，适合服装品牌、买手店、设计师品牌。",
+   "palette": {
+    "bg": "#0e0e0e",
+    "ink": "#f4f1ec",
+    "accent": "#c8b28a",
+    "soft": "#242220"
+   },
+   "layout": "grid",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "本季系列",
+    "秀场回顾",
+    "门店",
+    "联系我们"
+   ],
+   "features": [
+    "暗色主题",
+    "系列画廊",
+    "大图排版"
+   ],
+   "tags": [
+    "时尚",
+    "服装",
+    "品牌"
+   ],
+   "version": "2.2.0",
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "slug": "kids-edu",
+   "brand": "彩虹岛",
+   "title": "少儿培训机构站",
+   "category": "education",
+   "tier": "free",
+   "tagline": "让童年，闪闪发光",
+   "description": "明亮活泼的少儿机构站，课程、师资、校区、体验课预约，适合美术、舞蹈、编程少儿培训。",
+   "palette": {
+    "bg": "#fffdf5",
+    "ink": "#3a2e1a",
+    "accent": "#f97316",
+    "soft": "#ffedd5"
+   },
+   "layout": "grid",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "课程介绍",
+    "师资团队",
+    "体验课预约"
+   ],
+   "features": [
+    "课程卡片",
+    "师资列表",
+    "预约表单"
+   ],
+   "tags": [
+    "少儿",
+    "培训",
+    "美术"
+   ],
+   "version": "1.2.1",
+   "updatedAt": "2026-12-15"
+  },
+  {
+   "slug": "auto-service",
+   "brand": "驰骋汽修",
+   "title": "汽车服务连锁站",
+   "category": "transportation",
+   "tier": "vip",
+   "tagline": "爱车的事，交给专业的人",
+   "description": "硬朗深灰汽修站，保养套餐、门店网点、在线预约，适合汽修连锁、洗车美容、轮胎店。",
+   "palette": {
+    "bg": "#14181d",
+    "ink": "#eef1f4",
+    "accent": "#eab308",
+    "soft": "#232a31"
+   },
+   "layout": "dark",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "保养套餐",
+    "门店网点",
+    "在线预约"
+   ],
+   "features": [
+    "套餐报价",
+    "网点列表",
+    "预约表单"
+   ],
+   "tags": [
+    "汽车",
+    "汽修",
+    "保养"
+   ],
+   "version": "1.7.0",
+   "updatedAt": "2026-12-20"
+  },
+  {
+   "slug": "interior-design",
+   "brand": "筑间设计",
+   "title": "室内设计公司站",
+   "category": "construction",
+   "tier": "free",
+   "hot": true,
+   "tagline": "家，是生活的容器",
+   "description": "温润极简的室内设计站，案例、流程、报价估算，适合装修公司、设计工作室。",
+   "palette": {
+    "bg": "#faf8f5",
+    "ink": "#2f2a26",
+    "accent": "#a67c52",
+    "soft": "#ede4d8"
+   },
+   "layout": "split",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "设计案例",
+    "服务流程",
+    "报价咨询",
+    "联系我们"
+   ],
+   "features": [
+    "案例画廊",
+    "流程说明",
+    "咨询表单"
+   ],
+   "tags": [
+    "装修",
+    "设计",
+    "家居"
+   ],
+   "version": "1.8.0",
+   "updatedAt": "2026-12-24"
+  },
+  {
+   "slug": "music-artist",
+   "brand": "ECHO",
+   "title": "音乐人主页",
+   "category": "personal",
+   "tier": "vip",
+   "tagline": "听见，心里的回声",
+   "description": "暗色氛围音乐人站，专辑、巡演、周边，适合独立音乐人、乐队、DJ。",
+   "palette": {
+    "bg": "#100d18",
+    "ink": "#efeaf7",
+    "accent": "#a855f7",
+    "soft": "#241c38"
+   },
+   "layout": "dark",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "专辑",
+    "巡演日程",
+    "联系我们"
+   ],
+   "features": [
+    "暗色主题",
+    "专辑列表",
+    "巡演日程"
+   ],
+   "tags": [
+    "音乐",
+    "乐队",
+    "个人"
+   ],
+   "version": "1.3.0",
+   "updatedAt": "2026-12-19"
+  },
+  {
+   "slug": "news-portal",
+   "brand": "今日观察",
+   "title": "新闻资讯门户",
+   "category": "blog",
+   "tier": "free",
+   "tagline": "第一时间，读懂世界",
+   "description": "报纸式资讯门户，头条、频道、专题、快讯，适合媒体、自媒体、行业资讯站。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#191919",
+    "accent": "#c2410c",
+    "soft": "#f3f0ea"
+   },
+   "layout": "grid",
+   "font": "serif",
+   "pages": [
+    "首页",
+    "要闻",
+    "专题报道",
+    "关于我们"
+   ],
+   "features": [
+    "头条区",
+    "频道列表",
+    "专题页"
+   ],
+   "tags": [
+    "新闻",
+    "媒体",
+    "资讯"
+   ],
+   "version": "2.0.0",
+   "updatedAt": "2026-12-22"
+  },
+  {
+   "slug": "clinic-dental",
+   "brand": "皓齿口腔",
+   "title": "口腔诊所官网",
+   "category": "medical",
+   "tier": "free",
+   "tagline": "笑容，从一口好牙开始",
+   "description": "清新薄荷口腔站，项目、医生、价格、预约，适合口腔诊所、牙科连锁。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#123a3a",
+    "accent": "#0d9488",
+    "soft": "#ccfbf1"
+   },
+   "layout": "split",
+   "font": "sans",
+   "pages": [
+    "首页",
+    "诊疗项目",
+    "医生团队",
+    "价格表",
+    "在线预约"
+   ],
+   "features": [
+    "项目列表",
+    "价格表",
+    "预约表单"
+   ],
+   "tags": [
+    "口腔",
+    "牙科",
+    "诊所"
+   ],
+   "version": "1.5.1",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "slug": "coming-soon-pro",
+   "brand": "ORBIT",
+   "title": "产品发布预热页 Pro",
+   "category": "coming-soon",
+   "tier": "vip",
+   "tagline": "轨道已就绪，静候发射",
+   "description": "太空感预热页，倒计时、功能剧透、候补名单，适合硬件、App、游戏上线预热。",
+   "palette": {
+    "bg": "#070b1a",
+    "ink": "#e6ebff",
+    "accent": "#818cf8",
+    "soft": "#141c3d"
+   },
+   "layout": "center",
+   "font": "sans",
+   "pages": [
+    "预热页",
+    "功能剧透"
+   ],
+   "features": [
+    "倒计时",
+    "候补名单",
+    "功能剧透"
+   ],
+   "tags": [
+    "预热",
+    "发布",
+    "倒计时"
+   ],
+   "version": "1.1.0",
+   "updatedAt": "2026-12-21"
+  },
+  {
+   "slug": "resume-designer",
+   "brand": "苏晴",
+   "title": "设计师在线简历",
+   "category": "resume",
+   "tier": "free",
+   "tagline": "用作品，证明自己",
+   "description": "作品驱动的设计师简历，项目、技能、经历、联系方式，适合 UI/平面/插画设计师求职接单。",
+   "palette": {
+    "bg": "#ffffff",
+    "ink": "#26221f",
+    "accent": "#db2777",
+    "soft": "#fce7f3"
+   },
+   "layout": "sidebar",
+   "font": "sans",
+   "pages": [
+    "简历页",
+    "作品集",
+    "联系我"
+   ],
+   "features": [
+    "项目经历",
+    "技能标签",
+    "打印友好"
+   ],
+   "tags": [
+    "简历",
+    "设计师",
+    "求职"
+   ],
+   "version": "1.2.0",
+   "updatedAt": "2026-12-17"
+  }
+ ]
 }
