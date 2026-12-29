@@ -1,70 +1,8 @@
-<!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>广告审稿台｜晴野创意 QINGYE</title>
-<meta name="description" content="晴野创意广告审稿台：裁切预览、安全区、标题检查与送审清单。">
-<link rel="stylesheet" href="css/style.css"></head><body>
-<header><div class="wrap nav">
-<a class="logo" href="index.html"><span class="logo-mark">☀</span><span>晴野创意<small>QINGYE CREATIVE</small></span></a>
-<nav class="nav-links"><a href="index.html">首页</a><a href="work.html">案例</a><a href="services.html">服务</a><a href="process.html">流程</a><a href="review.html">广告审稿</a><a href="measurement.html">测量</a></nav>
-<div class="nav-cta"><a class="btn sun" href="brief.html">写一份简报 →</a><button class="burger" aria-label="菜单">☰</button></div>
-</div></header>
-
-<section class="page-hero"><div class="wrap">
-<span class="eyebrow"><i></i>广告审稿台</span>
-<h1>素材送审前，<br>先在这里<span class="hl">过一遍</span>。</h1>
-<p class="lead">这是我们内部审稿用的小工具，开放给你玩：切换裁切比例看画面会不会被切掉关键信息，写标题实时看长度，清单逐项打勾再送审。</p>
-</div></section>
-<section class="section" style="padding-top:30px"><div class="wrap"><div class="grid2" style="align-items:start">
-<div class="crop-stage reveal">
-<h3>① 裁切预览</h3>
-<div class="chips mt">
-<button class="chip sel" data-crop="r169" data-note="16:9 横版：适合视频号横版、公众号头图、B 站。注意左右边缘别放关键文字。">16:9 横版</button>
-<button class="chip" data-crop="r11" data-note="1:1 方版：适合朋友圈、信息流方图。主体放中央，标题压底部渐变上。">1:1 方版</button>
-<button class="chip" data-crop="r916" data-note="9:16 竖版：抖音/小红书全屏。上下各留 12% 给平台按钮和文案区。">9:16 竖版</button>
-<button class="chip" id="safe-toggle">显示安全区</button>
-</div>
-<div class="crop-frame r169">
-<img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=1200&q=80" alt="广告素材预览图">
-<div class="safe"></div>
-<div class="crop-caption">把主标题写在这里，先看它在画面里站不站得住</div>
-</div>
-<p id="crop-note" style="color:var(--muted)">16:9 横版：适合视频号横版、公众号头图、B 站。注意左右边缘别放关键文字。</p>
-</div>
-<div>
-<div class="card reveal"><h3>② 标题检查</h3>
-<p>信息流里用户只扫一眼。标题先说清「给谁、有什么好处」，再谈文采。</p>
-<div class="field mt"><label for="headline-input">你的广告主标题</label>
-<input type="text" id="headline-input" maxlength="40" placeholder="例：熬夜脸急救包，3 天透亮回来"></div>
-<p id="headline-score"><b>—</b><br><small>输入标题后实时评分，并同步显示在左侧画面上</small></p></div>
-<div class="card reveal mt"><h3>③ 送审清单</h3>
-<p id="check-text" style="margin:8px 0 12px;font-weight:700"></p>
-<div class="progress"><i id="check-progress"></i></div>
-<div style="display:grid;gap:10px;margin-top:18px">
-<label class="check-item"><input type="checkbox"><span>主体在安全区内<small>切换三种裁切都不切掉产品和人脸</small></span></label>
-<label class="check-item"><input type="checkbox"><span>前 3 秒有钩子<small>视频开头就出现利益点或冲突，不等铺垫</small></span></label>
-<label class="check-item"><input type="checkbox"><span>没有极限词<small>「最、第一、100%」等违禁词已替换</small></span></label>
-<label class="check-item"><input type="checkbox"><span>落地页与素材一致<small>点进来看到的和广告说的是同一件事</small></span></label>
-<label class="check-item"><input type="checkbox"><span>授权齐全<small>字体、音乐、肖像都有商用授权</small></span></label>
-</div></div>
-</div></div></div></section>
-
-<section class="section" style="padding-top:10px"><div class="wrap">
-<div class="section-head reveal"><span class="eyebrow"><i></i>审稿标准</span><h2>我们驳回素材，通常因为这三件事</h2></div>
-<div class="grid3">
-<div class="card reveal"><div class="icon" style="background:var(--pink)">✂️</div><h3>关键信息被裁掉</h3><p>竖版素材直接裁成横版，产品只剩一半。每个比例单独构图，别指望一刀切。</p></div>
-<div class="card reveal"><div class="icon" style="background:#ffe9a8">🪝</div><h3>钩子来得太晚</h3><p>前 3 秒还在放 Logo 动画，用户已经划走了。先给结果，再讲品牌。</p></div>
-<div class="card reveal"><div class="icon" style="background:var(--sky)">🔗</div><h3>点进来对不上</h3><p>广告说五折、落地页原价。转化率掉一半不说，还伤信任、招投诉。</p></div>
-</div>
-<div class="cta-band reveal" style="margin-top:52px"><h2>素材总被驳回？让我们帮你审</h2><p>把在投素材发进简报，我们免费回一份审稿意见：哪里会被切、哪里没钩子、哪里对不上。</p><a class="btn" href="brief.html">写简报，附上你的素材 →</a></div>
-</div></section>
-<footer><div class="wrap">
-<div class="foot-grid">
-<div><p class="foot-big">让好产品，<br>被更多人点开。</p><p style="margin-top:16px;max-width:320px">晴野创意是一家数字营销工作室，陪品牌把创意做成能被测量的增长。</p></div>
-<div><h4>逛一逛</h4><a href="work.html">案例作品</a><a href="services.html">服务与报价</a><a href="process.html">合作流程</a><a href="brief.html">写一份简报</a></div>
-<div><h4>工具箱</h4><a href="review.html">广告审稿台</a><a href="measurement.html">效果测量</a><a href="services.html#pricing">报价范围</a><a href="process.html#faq">常见问题</a></div>
-<div><h4>联系我们</h4><a href="mailto:hello@qingye.example">hello@qingye.example</a><a href="brief.html">微信：QingYeCreative</a><p style="padding:4px 0">上海 · 远程协作全国</p><p style="padding:4px 0">周一至周五 10:00–19:00</p></div>
-</div>
-<div class="foot-bottom"><span>© 2026 晴野创意 QINGYE CREATIVE · 模板演示站，品牌与数据均为示意</span><span>图片来自 Unsplash 免费图库</span></div>
-</div></footer>
-<script src="js/main.js"></script></body></html>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>审广告｜晴野创意</title><meta name="description" content="审一条手机广告"><link rel="stylesheet" href="css/style.css"></head><body>
+<header><a class="logo" href="index.html"><span class="sun">☀</span>晴野创意</a><nav><div class="drop"><button type="button">案例 <span>⌄</span></button><div class="menu"><a href="campaigns.html">全部案例</a><a href="pip.html">泡泡岛汽水</a><a href="bloom.html">夜绽花园</a><a href="fold.html">折光灯具</a></div></div><div class="drop"><button type="button">服务 <span>⌄</span></button><div class="menu"><a href="services.html">全部服务</a><a href="strategy.html">品牌策略</a><a href="paid-social.html">社媒投放</a><a href="photography.html">产品摄影</a><a href="copywriting.html">广告文案</a><a href="landing-pages.html">落地页</a><a href="measurement.html">效果测量</a></div></div><div class="drop"><button type="button">目标 <span>⌄</span></button><div class="menu"><a href="launch.html">发布新品</a><a href="tickets.html">卖票</a><a href="visits.html">预约到店</a></div></div><div class="drop"><button type="button">机构 <span>⌄</span></button><div class="menu"><a href="agency.html">关于我们</a><a href="process.html">合作流程</a><a href="studio.html">我们的工作室</a><a href="contact.html">联系我们</a></div></div><div class="drop"><button type="button">指南 <span>⌄</span></button><div class="menu"><a href="brief.html">写简报</a><a href="samples.html">寄样品</a><a href="review.html">审广告</a><a href="destination.html">查落地页</a><a href="planner.html">项目规划</a></div></div></nav><div class="head-r"><button class="auto" id="themeBtn" type="button">◐ 自动</button><a class="start" href="project.html">开始项目 ↗</a><button class="burger" id="burger" aria-label="菜单">☰</button></div></header><main><section class="p-hero"><p class="eyebrow">指南</p><h1>审一条手机广告。</h1><p class="sub">从客人会用的屏幕尺寸开始。读文字、查主体、试行动。</p><figure class="hero-img"><img class="" src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80" alt="校样 / 第一裁切" loading="lazy" onerror="this.onerror=null;this.src='https://picsum.photos/seed/qingye-paper/900/1100'"><figcaption>校样 / 第一裁切</figcaption></figure></section><section class="sec"><p class="eyebrow">试裁切</p><h2>让花留在画面里</h2><p class="lead">切换投放位置，试不同标题。内框代表示例边距。批准前检查实际投放位置。</p><div class="scope"><label>标题 <select id="cropHead"><option>入夜后逛花园</option><option>周五见</option><option>灯笼小径</option></select></label><div class="cropbox"><span id="cropOut">入夜后逛花园</span></div><p>竖版裁切给优惠留了空间。</p></div></section><section class="sec"><p class="eyebrow">读两遍</p><h2>检查小事</h2><p class="lead"></p><div class="grid3"><article class="card"><h3>焦点</h3><p>盖住文字。小裁切里还能认出主体吗？</p></article><article class="card"><h3>字形</h3><p>一臂距离读名字，找消失在照片里的字母。</p></article><article class="card"><h3>行动</h3><p>读广告旁票上的时间与日期。</p></article></div></section><section class="sec"><p class="eyebrow">修改意见</p><h2>告诉我们移动什么</h2><p class="lead">说清位置、消失的细节与要保护的部分。例如把花心留在方框内，时间移到它下方。</p><p><a class="uline" href="process.html">看审稿流程 ↗</a></p></section></main><footer><div class="foot"><div><p class="foot-big">让它被点开。</p><p>晴野创意 · 上海的数字营销机构，做社媒广告与落地页。</p></div>
+<div><h4>案例</h4><a href="campaigns.html">全部案例</a><a href="pip.html">泡泡岛汽水</a><a href="bloom.html">夜绽花园</a><a href="fold.html">折光灯具</a></div>
+<div><h4>服务</h4><a href="services.html">全部服务</a><a href="photography.html">产品摄影</a><a href="landing-pages.html">落地页</a><a href="measurement.html">效果测量</a></div>
+<div><h4>机构</h4><a href="agency.html">关于我们</a><a href="process.html">合作流程</a><a href="studio.html">工作室</a><a href="contact.html">联系我们</a></div>
+<div><h4>指南</h4><a href="brief.html">写简报</a><a href="review.html">审广告</a><a href="destination.html">查落地页</a><a href="privacy.html">隐私政策</a><a href="terms.html">服务条款</a></div></div>
+<div class="foot-b"><span>© 2026 晴野创意 · 模板演示，品牌与数据均为示意</span><span>图片来自 Unsplash 免费图库</span></div></footer><script src="js/main.js"></script></body></html>
