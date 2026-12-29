@@ -1,23 +1,41 @@
 {
   "files": {
     "main.css": "/static/css/main.62647026.css",
-    "main.js": "/static/js/main.88ba2896.js",
+    "main.js": "/static/js/main.690398f6.js",
     "static/js/453.c582b51e.chunk.js": "/static/js/453.c582b51e.chunk.js",
+    "static/media/jpg": "/static/media/c84dcd9bb2b04280a4c923c99eeebecc.432f1b1125a1a2049f9d.jpg",
+    "static/media/banner-shape-1.png": "/static/media/banner-shape-1.a65ebbb99c3657a4d917.png",
+    "static/media/jquery.svg": "/static/media/jquery.c34be1effdb24f37262acf5816ca9694.svg",
     "static/media/circle-text-light.svg": "/static/media/circle-text-light.27b06884777682f0518992fe87ca8458.svg",
     "static/media/circle-text.svg": "/static/media/circle-text.6be8cbf8fc828ffe7b85c7ada30b8240.svg",
+    "static/media/postman.svg": "/static/media/postman.268d4738c66eb09f17bc0ea14f28a820.svg",
+    "static/media/less.svg": "/static/media/less.ec34f38983c574e7c0623c5086a76493.svg",
+    "static/media/mysql.svg": "/static/media/mysql.acd761413821a53cff36b49e6fdef476.svg",
+    "static/media/ps.svg": "/static/media/ps.c932773b4967c348a7222c5ebf2108a4.svg",
+    "static/media/github.svg": "/static/media/github.871f2d0c3b92004c168e2525561702e6.svg",
+    "static/media/bootstrap.svg": "/static/media/bootstrap.bdbe41e14c545eae30d3f9d545789393.svg",
+    "static/media/redux.svg": "/static/media/redux.c2be30ee65741461d6e45b786e186fb0.svg",
     "static/media/cursorbtn.svg": "/static/media/cursorbtn.0772ca23bfbe30dfb7fc.svg",
     "static/media/slick.svg": "/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/react.svg": "/static/media/react.d9c58c015201b57bf9dba45614ae32ed.svg",
     "static/media/slick.eot": "/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/py.svg": "/static/media/py.7b3ee890a18106f475ace66a00df05c6.svg",
     "static/media/slick.ttf": "/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/npm.svg": "/static/media/npm.bd9c3c441481d2c917d7da736d786fe1.svg",
     "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
+    "static/media/js.svg": "/static/media/js.7eab75c7164461d22cf43bdbec594345.svg",
     "static/media/cursor.svg": "/static/media/cursor.945ad511b99d15ab0fac.svg",
+    "static/media/django.svg": "/static/media/django.8350f37ef08331e4e92c55877e923ef0.svg",
+    "static/media/css.svg": "/static/media/css.4ad25afd5ef66bbd16ea79d598ba21fa.svg",
+    "static/media/html.svg": "/static/media/html.e039aa7925c8d3d796876b7c9fb17d45.svg",
+    "static/media/vue.svg": "/static/media/vue.a1e5e748b0aba1a514d4be35987d8705.svg",
     "index.html": "/index.html",
     "main.62647026.css.map": "/static/css/main.62647026.css.map",
-    "main.88ba2896.js.map": "/static/js/main.88ba2896.js.map",
+    "main.690398f6.js.map": "/static/js/main.690398f6.js.map",
     "453.c582b51e.chunk.js.map": "/static/js/453.c582b51e.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.62647026.css",
-    "static/js/main.88ba2896.js"
+    "static/js/main.690398f6.js"
   ]
 }
